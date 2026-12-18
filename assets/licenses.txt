@@ -1,3 +1,11 @@
+Mermaid 13.0.0
+
+Source: https://registry.npmjs.org/mermaid/-/mermaid-13.0.0.tgz
+The unmodified browser bundle is assets/vendor/mermaid/mermaid.min.js.
+Its MIT license is in assets/vendor/mermaid/LICENSE; bundled third-party
+notices are retained in the JavaScript file.
+
+
 Original site CSS
 
 The MIT License (MIT)

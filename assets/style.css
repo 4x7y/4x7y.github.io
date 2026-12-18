@@ -579,6 +579,18 @@ summary:focus-visible { outline: 2px solid var(--color-accent); outline-offset: 
 .content .katex-display { overflow-x: auto; overflow-y: hidden; padding: .25em 0; }
 .content .katex { overflow-wrap: normal; }
 .content .katex img { display: inline; }
+.diagram {
+  margin: 1rem 0;
+  padding: 1rem;
+  min-width: 0;
+  max-width: 100%;
+  overflow-x: auto;
+  border: 1px solid var(--color-border);
+  border-radius: 4px;
+  background: var(--color-paper);
+}
+.diagram > svg { display: block; height: auto; margin: 0 auto; }
+.diagram-error { color: var(--color-muted); font-size: 0.9em; }
 @media (max-width: 600px) {
   #header #nav { clear: both; padding-top: .75rem; }
   #header #nav ul li { margin: .25rem .5rem .25rem 0; }

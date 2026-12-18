@@ -9,6 +9,7 @@
   <link rel="icon" href="../../assets/favicon.ico">
   <link rel="stylesheet" href="../../assets/style.css">
   <link rel="stylesheet" href="../../assets/katex.css">
+  <script defer src="../../assets/diagrams.js"></script>
 </head>
 
 <body class="max-width mx-auto px3">
@@ -248,13 +249,19 @@ This is challenging for continuous or high-dimensional action spaces.</p>
 <p><img src="../../assets/figures/policy-optimization/p006-success-stories.png" alt="Examples of successful policy optimization applications."></p>
 <p><em>Examples of successful policy optimization applications.</em></p>
 <h2 id="Policy-optimization-in-the-RL-landscape">Policy optimization in the RL landscape</h2>
-<pre><code class="language-text">Policy optimization
-  ├─ Derivative-free / evolutionary search
-  └─ Policy gradients ────────────────────┐
-Dynamic programming                      ├─ Actor–critic methods
-  ├─ Policy iteration ────────────────────┤
-  └─ Value iteration ─────────────────────┘
-       └─ Q-learning
+<pre><code class="language-mermaid">flowchart TD
+  accTitle: Policy optimization in the reinforcement-learning landscape
+  accDescr: Policy optimization includes derivative-free search and policy gradients. Dynamic programming includes policy iteration and value iteration, which leads to Q-learning. Policy gradients, policy iteration, and value iteration connect to actor–critic methods. Modified policy iteration connects policy iteration and value iteration.
+
+  PO[&quot;Policy optimization&quot;] --&gt; DF[&quot;Derivative-free / evolutionary search&quot;]
+  PO --&gt; PG[&quot;Policy gradients&quot;]
+  DP[&quot;Dynamic programming&quot;] --&gt; PI[&quot;Policy iteration&quot;]
+  DP --&gt; VI[&quot;Value iteration&quot;]
+  VI --&gt; Q[&quot;Q-learning&quot;]
+  PG --&gt; AC[&quot;Actor–critic methods&quot;]
+  PI --&gt; AC
+  VI --&gt; AC
+  PI &lt;-.-&gt;|Modified policy iteration| VI
 </code></pre>
 <p>Modified policy iteration connects policy iteration and value iteration.</p>
 <p><em>Relationships among reinforcement-learning methods.
