@@ -22,7 +22,10 @@
             theme: 'base',
             fontFamily: getComputedStyle(document.body).fontFamily,
             fontSize: 14,
+            output: { cssVariables: false },
             themeVariables: {
+              fontSize: '14px',
+              background: color('paper'),
               primaryColor: color('tint'),
               primaryTextColor: color('ink'),
               primaryBorderColor: color('accent'),
@@ -51,10 +54,9 @@
       const diagram = document.createElement('div')
       diagram.className = 'diagram'
       diagram.innerHTML = svg
-      // Keep labels readable on small screens; wide diagrams scroll within the page.
+      // Allow modest shrinking to fit the column, then scroll to keep labels readable.
       const drawing = diagram.querySelector('svg')
-      drawing.style.width = `${drawing.viewBox.baseVal.width}px`
-      drawing.style.maxWidth = 'none'
+      drawing.style.minWidth = `${drawing.viewBox.baseVal.width * 0.85}px`
       pre.replaceWith(diagram)
       bindFunctions?.(diagram)
     } catch (error) {

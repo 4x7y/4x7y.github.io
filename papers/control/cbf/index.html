@@ -16,6 +16,24 @@
   <div class="content index py4">
     <article class="post">
       <div class="content"><p><a href="../index.html">../</a></p><h1 id="CBF">CBF</h1>
+<details class="spoiler" id="black2024">
+<summary class="spoiler-title"><b>CBFKIT: A Control Barrier Function Toolbox for Robotics Applications</b> [<i>Black, Fainekos, Hoxha, Okamoto, Prokhorov</i>, 2024]</summary>
+<div class="spoiler-content"><blockquote>
+<p>Mitchell Black, Georgios Fainekos, Bardh Hoxha, Hideki Okamoto, and Danil Prokhorov. &quot;<a target="_blank" rel="noopener noreferrer" href="https://arxiv.org/abs/2404.07158">CBFKIT: A Control Barrier Function Toolbox for Robotics Applications</a>.&quot; <em>IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)</em>, 2024.</p>
+</blockquote>
+<p><a target="_blank" rel="noopener noreferrer" href="https://arxiv.org/pdf/2404.07158">PDF</a> · <a target="_blank" rel="noopener noreferrer" href="https://github.com/bardhh/cbfkit">Code</a></p>
+<p>CBFKit is a Python toolbox with ROS integration for building safety-critical robotic planning and control systems. It supports control barrier function methods for deterministic and stochastic dynamics, with multiple CBF variants and connections to predictive motion planners. Its framework accommodates robot environments, maps, and multi-robot applications. The paper demonstrates the toolbox on the Toyota Human Support Robot (HSR) in simulation and physical experiments.</p>
+</div>
+</details>
+<details class="spoiler" id="chen2021">
+<summary class="spoiler-title"><b>Backup Control Barrier Functions: Formulation and Comparative Study</b> [<i>Chen, Jankovic, Santillo, Ames</i>, 2021]</summary>
+<div class="spoiler-content"><blockquote>
+<p>Yuxiao Chen, Mrdjan Jankovic, Mario Santillo, and Aaron D. Ames. &quot;<a target="_blank" rel="noopener noreferrer" href="https://arxiv.org/abs/2104.11332">Backup Control Barrier Functions: Formulation and Comparative Study</a>.&quot; <em>60th IEEE Conference on Decision and Control (CDC)</em>, 2021: 6835–6841.</p>
+</blockquote>
+<p><a target="_blank" rel="noopener noreferrer" href="https://arxiv.org/pdf/2104.11332">PDF</a> · <a target="_blank" rel="noopener noreferrer" href="https://doi.org/10.1109/CDC45484.2021.9683111">Published paper</a></p>
+<p>The paper develops a CBF-QP safety filter around a control-invariant set defined implicitly by a fixed backup policy. Forward simulation of the backup dynamics evaluates the set online, avoiding its explicit construction and supplying a feasible backup input for the safety filter. The authors derive the formulation step by step, establish a relative-degree-one property under stated assumptions, and compare the resulting invariant sets with Hamilton–Jacobi and sum-of-squares approaches. The comparisons examine how a well-chosen backup policy can reduce conservatism while keeping computation tractable.</p>
+</div>
+</details>
 <details class="spoiler" id="gurriet2020">
 <summary class="spoiler-title"><b>A Scalable Safety Critical Control Framework for Nonlinear Systems</b> [<i>Gurriet, Mote, Singletary, Nilsson, Feron, Ames</i>, 2020]</summary>
 <div class="spoiler-content"><blockquote>
@@ -23,6 +41,15 @@
 </blockquote>
 <p><a target="_blank" rel="noopener noreferrer" href="https://authors.library.caltech.edu/records/r7hb2-k2x53">Open-access paper</a></p>
 <p>The framework uses a backup controller and finite-horizon simulation of its closed-loop dynamics to enforce safety for nonlinear systems. It connects invariant-set methods with predictive control, using the backup trajectory to determine admissible inputs without explicitly constructing the full safe set. The paper examines how the backup controller affects conservatism, how relaxing its stabilization requirements changes the safety guarantees, and how different safety filters trade computational cost against intervention. Applications include a Segway, an industrial manipulator, a quadrotor, and a lower-body exoskeleton.</p>
+</div>
+</details>
+<details class="spoiler" id="muraccioli2026">
+<summary class="spoiler-title"><b>Safe Execution of RL Policies Via Acceleration-Based CBF-QP Constraint Enforcement for Real-World Robotic Deployments</b> [<i>Muraccioli, Cariou, Leziart, Celerier, Demont, Venture, Benallegue</i>, 2026]</summary>
+<div class="spoiler-content"><blockquote>
+<p>Bastien Muraccioli, Alice Cariou, Pierre-Alexandre Leziart, Mathieu Celerier, Arnaud Demont, Gentiane Venture, and Mehdi Benallegue. &quot;<a target="_blank" rel="noopener noreferrer" href="https://arxiv.org/abs/2607.14488">Safe Execution of RL Policies Via Acceleration-Based CBF-QP Constraint Enforcement for Real-World Robotic Deployments</a>.&quot; <em>IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)</em>, 2026: 8500–8507.</p>
+</blockquote>
+<p><a target="_blank" rel="noopener noreferrer" href="https://arxiv.org/pdf/2607.14488">PDF</a> · <a target="_blank" rel="noopener noreferrer" href="https://doi.org/10.1109/IROS61738.2026.11777028">Published paper</a> · <a target="_blank" rel="noopener noreferrer" href="https://safe-rl-qp.github.io/">Project</a></p>
+<p>Acc-CBF-QP filters a trained RL policy at runtime using an acceleration-level quadratic program, without retraining the policy. It combines CBF constraints for joint position, velocity, torque, and collision avoidance. TorqueTask minimizes changes to the policy&#39;s torque command, while the Forward Dynamics Task minimizes changes to the resulting acceleration. The safety analysis assumes QP feasibility and bounded modeling error. Experiments with a Kinova Gen3 manipulator and a Unitree H1 humanoid show reduced constraint violations in simulation and on hardware, with nominal task performance preserved when constraints are inactive.</p>
 </div>
 </details></div>
     </article>
