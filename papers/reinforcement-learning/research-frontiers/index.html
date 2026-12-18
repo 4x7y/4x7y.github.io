@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, follow">
+  <title>Research Frontiers and Learning Resources (2016)</title>
+  <link rel="icon" href="../../../assets/favicon.ico">
+  <link rel="stylesheet" href="../../../assets/style.css">
+  <link rel="stylesheet" href="../../../assets/katex.css">
+</head>
+
+<body class="max-width mx-auto px3">
+  <div class="content index py4">
+    <article class="post">
+      <div class="content"><p><a href="../index.html">../</a></p><h1 id="Research-Frontiers-and-Learning-Resources-2016">Research Frontiers and Learning Resources (2016)</h1>
+<p>A snapshot of reinforcement-learning research and resources in 2016. For PPO-Clip, TD3, and SAC, see the <a href="../../../papers/reinforcement-learning/policy-optimization/index.html">policy-optimization notes</a>.</p>
+<p>Data efficiency has several distinct ingredients: reuse previously collected experience, reduce variance in the update estimator, and collect more informative experience through exploration. Improving one does not automatically solve the others. The later TD3 and SAC discussion illustrates developments in the first of these directions.</p>
+<p>Research directions and representative work available by 2016 include:</p>
+<h3 id="Off-policy-policy-gradients-actor-critic-and-connections-with-QQQ-learning">Off-policy policy gradients, actor–critic, and connections with <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>Q</mi></mrow><annotation encoding="application/x-tex">Q</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8778em;vertical-align:-0.1944em;"></span><span class="mord mathnormal">Q</span></span></span></span>-learning</h3>
+<p>DDPG (Lillicrap et al., 2015); Q-prop (Gu et al., 2016); Doubly Robust
+(Dudik et al., 2011); PGQ (O&#39;Donoghue et al., 2016); ACER (Wang et al.,
+2016); <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>Q</mi><mo stretchy="false">(</mo><mi>λ</mi><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">Q(\lambda)</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord mathnormal">Q</span><span class="mopen">(</span><span class="mord mathnormal">λ</span><span class="mclose">)</span></span></span></span> (Harutyunyan et al., 2016); Retrace(<span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>λ</mi></mrow><annotation encoding="application/x-tex">\lambda</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6944em;"></span><span class="mord mathnormal">λ</span></span></span></span>)
+(Munos et al., 2016).</p>
+<h3 id="Exploration">Exploration</h3>
+<p>VIME (Houthooft et al., 2016); Count-Based Exploration (Bellemare et al.,
+2016); #Exploration (Tang et al., 2016); Curiosity (Schmidhuber, 1991).</p>
+<h3 id="Auxiliary-objectives">Auxiliary objectives</h3>
+<p><a href="../../../notes/mirowski2016.html">Learning to Navigate</a> (Mirowski et al., 2016); RL with Unsupervised
+Auxiliary Tasks (Jaderberg et al., 2016).</p>
+<h3 id="Multi-task-learning-and-transfer-including-simulation-to-reality">Multi-task learning and transfer, including simulation to reality</h3>
+<p>DeepDriving (Chen et al., 2015); Progressive Nets (Rusu et al., 2016);
+Flight without a Real Image (Sadeghi and Levine, 2016); Sim2Real Visuomotor
+(Tzeng et al., 2016); Sim2Real Inverse Dynamics (Christiano et al., 2016);
+Modular NNs (Devin*, Gupta*, et al., 2016).</p>
+<h3 id="Language">Language</h3>
+<p>Learning to Communicate (Foerster et al., 2016); Multitask RL with Policy
+Sketches (Andreas et al., 2016); Learning Language through Interaction
+(Wang et al., 2016).</p>
+<h3 id="Meta-reinforcement-learning">Meta-reinforcement learning</h3>
+<p>RL<span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mrow></mrow><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">^2</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8141em;"></span><span class="mord"><span></span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8141em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight">2</span></span></span></span></span></span></span></span></span></span></span>: Fast RL through Slow RL (Duan et al., 2016); Learning to
+Reinforcement Learn (Wang et al., 2016); Learning to Experiment (Denil
+et al., 2016); Learning to Learn for Black-Box Optimization (Chen et al., 2016).</p>
+<h3 id="24-7-data-collection">24/7 data collection</h3>
+<p><a href="../../../notes/pinto2015.html">Learning to Grasp from 50K Tries</a> (Pinto and Gupta, 2015); Learning Hand-Eye
+Coordination (Levine et al., 2016); Learning to Poke by Poking (Agrawal
+et al., 2016).</p>
+<h3 id="Safety">Safety</h3>
+<p>Survey: Garcia and Fernandez, JMLR 2015.</p>
+<h3 id="Architectures">Architectures</h3>
+<p>Memory and Active Perception in Minecraft (Oh et al., 2016); DRQN
+(Hausknecht and Stone, 2015); Dueling Networks (Wang et al., 2016).</p>
+<h3 id="Inverse-reinforcement-learning">Inverse reinforcement learning</h3>
+<p>Generative Adversarial Imitation Learning (Ho et al., 2016); Guided Cost
+Learning (Finn et al., 2016); MaxEnt Deep RL (Wulfmeier et al., 2016).</p>
+<h3 id="Model-based-reinforcement-learning">Model-based reinforcement learning</h3>
+<p>Deep Visual Foresight (Finn and Levine, 2016); Embed to Control (Watter
+et al., 2015); Spatial Autoencoders for Visuomotor Learning (Finn et al.,
+2015); PILCO (Deisenroth et al., 2015).</p>
+<h3 id="Hierarchical-reinforcement-learning">Hierarchical reinforcement learning</h3>
+<p>Modulated Locomotor Controllers (Heess et al., 2016); STRAW (Vezhnevets
+et al., 2016); Option-Critic (Bacon et al., 2016); h-DQN (Kulkarni et al.,
+2016); Hierarchical Lifelong Learning in Minecraft (Tessler et al., 2016).</p>
+<h2 id="Courses">Courses</h2>
+<ul>
+<li><p>CS294-112 Deep Reinforcement Learning, UC Berkeley; Sergey Levine,
+John Schulman, and Chelsea Finn.
+<a target="_blank" rel="noopener noreferrer" href="http://rll.berkeley.edu/deeprlcourse/">http://rll.berkeley.edu/deeprlcourse/</a></p>
+</li>
+<li><p>COMPM050 / COMPGI13 Reinforcement Learning, UCL; David Silver.
+<a target="_blank" rel="noopener noreferrer" href="http://www0.cs.ucl.ac.uk/staff/D.Silver/web/Teaching.html">http://www0.cs.ucl.ac.uk/staff/D.Silver/web/Teaching.html</a></p>
+</li>
+</ul>
+<h2 id="Code-bases">Code bases</h2>
+<ul>
+<li><p>rllab: Duan, Chen, Houthooft, Schulman, et al.
+<a target="_blank" rel="noopener noreferrer" href="https://github.com/openai/rllab">https://github.com/openai/rllab</a></p>
+</li>
+<li><p>GPS: Finn, Zhang, Fu, Tan, McCarthy, Scharff, Stadie, and Levine.
+<a target="_blank" rel="noopener noreferrer" href="http://rll.berkeley.edu/gps/">http://rll.berkeley.edu/gps/</a></p>
+</li>
+<li><p>Rlpy: Geramifard, Klein, Dann, Dabney, and How.
+<a target="_blank" rel="noopener noreferrer" href="https://rlpy.readthedocs.io/en/latest/">https://rlpy.readthedocs.io/en/latest/</a></p>
+</li>
+</ul>
+<p><img src="../../../assets/figures/policy-optimization/p112-rllab.png" alt="rllab"></p>
+<p><img src="../../../assets/figures/policy-optimization/p112-gps-site.png" alt="gps site"></p>
+<p><em>rllab and GPS project websites.</em></p>
+<h2 id="Environments">Environments</h2>
+<ul>
+<li><p>Arcade Learning Environment (ALE): Bellemare et al., JAIR 2013.</p>
+</li>
+<li><p>MuJoCo: Todorov. <a target="_blank" rel="noopener noreferrer" href="http://mujoco.org">http://mujoco.org</a></p>
+</li>
+<li><p>Minecraft: Microsoft.</p>
+</li>
+<li><p>DeepMind Lab / Labyrinth: DeepMind.</p>
+</li>
+<li><p>OpenAI Gym: <a target="_blank" rel="noopener noreferrer" href="https://gym.openai.com/">https://gym.openai.com/</a></p>
+</li>
+<li><p>Universe: <a target="_blank" rel="noopener noreferrer" href="https://universe.openai.com/">https://universe.openai.com/</a></p>
+</li>
+</ul>
+<p><img src="../../../assets/figures/policy-optimization/p113-ale.png" alt="ale"></p>
+<p><img src="../../../assets/figures/policy-optimization/p113-mujoco.png" alt="mujoco"></p>
+<p><img src="../../../assets/figures/policy-optimization/p113-minecraft.png" alt="minecraft"></p>
+<p><img src="../../../assets/figures/policy-optimization/p113-lab.png" alt="lab"></p>
+<p><img src="../../../assets/figures/policy-optimization/p113-gym.png" alt="gym"></p>
+<p><img src="../../../assets/figures/policy-optimization/p113-universe.png" alt="universe"></p>
+<p><em>Reinforcement-learning environments.</em></p>
+<h2 id="Universe-and-World-of-Bits">Universe and World of Bits</h2>
+<p>Universe was a software platform for measuring and training an AI&#39;s general
+intelligence across games, websites, and other applications. Its 2016 release
+was described as containing a thousand environments,
+including Flash games, browser tasks, and games such as slither.io,
+StarCraft, and GTA V.</p>
+<p>Example applications include:</p>
+<ul>
+<li><p>Universe – Games.</p>
+</li>
+<li><p>World of Bits (WoB): “Mini-WoB” — AI follows instructions.</p>
+</li>
+<li><p>World of Bits: Real Browser Tasks — AI books plane tickets.</p>
+</li>
+<li><p>World of Bits: Educational Games — AI goes to school.</p>
+</li>
+</ul>
+<p><a target="_blank" rel="noopener noreferrer" href="https://universe.openai.com">https://universe.openai.com</a></p>
+<h2 id="Related-topics">Related topics</h2>
+<ol>
+<li><p>Derivative-free methods: cross-entropy method, finite differences,
+and fixing the random seed.</p>
+</li>
+<li><p>Likelihood-ratio policy gradients: derivation and the connection
+with importance sampling.</p>
+</li>
+<li><p>Natural gradients and trust regions: TRPO.</p>
+</li>
+<li><p>Actor–critic methods and variance reduction: GAE and A3C.</p>
+</li>
+<li><p>Pathwise derivatives: DPG, DDPG, and SVG.</p>
+</li>
+<li><p>Stochastic computation graphs, generalizing likelihood-ratio and
+pathwise estimators.</p>
+</li>
+<li><p>Guided policy search.</p>
+</li>
+<li><p>Research frontiers.</p>
+</li>
+</ol>
+</div>
+    </article>
+    <footer id="footer">
+      <div class="footer-right"><a href="../../../index.html">Notes</a></div>
+    </footer>
+  </div>
+</body>
+
+</html>

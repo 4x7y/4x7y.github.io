@@ -1,314 +1,45 @@
-<!DOCTYPE html>
-<html lang=En>
-<head><meta name="generator" content="Hexo 3.8.0">
-    <!-- hexo-inject:begin --><!-- hexo-inject:end --><!-- so meta -->
-    <meta charset="utf-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="HandheldFriendly" content="True">
-    <meta name="robots" content="noindex">
-    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
-    <meta name="description" content="Posa, Michael, Cecilia Cantu, and Russ Tedrake. “A direct method for trajectory optimization of rigid bodies through contact.“ The International Journal of Robotics Research 33.1 (2014): 69-81.  Traj">
-<meta property="og:type" content="website">
-<meta property="og:title" content="A direct method for trajectory optimization of rigid bodies through contact">
-<meta property="og:url" content="http://xueyuechuan.me/notes/posa2014.html">
-<meta property="og:site_name" content="Yuechuan&#39;s Blog">
-<meta property="og:description" content="Posa, Michael, Cecilia Cantu, and Russ Tedrake. “A direct method for trajectory optimization of rigid bodies through contact.“ The International Journal of Robotics Research 33.1 (2014): 69-81.  Traj">
-<meta property="og:locale" content="English">
-<meta property="og:updated_time" content="2019-06-29T02:36:39.308Z">
-<meta name="twitter:card" content="summary">
-<meta name="twitter:title" content="A direct method for trajectory optimization of rigid bodies through contact">
-<meta name="twitter:description" content="Posa, Michael, Cecilia Cantu, and Russ Tedrake. “A direct method for trajectory optimization of rigid bodies through contact.“ The International Journal of Robotics Research 33.1 (2014): 69-81.  Traj">
-    
-    
-        
-          
-              <link rel="shortcut icon" href="/images/favicon.ico">
-          
-        
-        
-          
-            <link rel="icon" type="image/png" href="/images/favicon-192x192.png" sizes="192x192">
-          
-        
-        
-          
-            <link rel="apple-touch-icon" sizes="180x180" href="/images/apple-touch-icon.png">
-          
-        
-    
-    <!-- title -->
-    <title>A direct method for trajectory optimization of rigid bodies through contact</title>
-    <!-- styles -->
-    <link rel="stylesheet" href="/css/style.css">
-    <!-- persian styles -->
-    
-      <link rel="stylesheet" href="/css/rtl.css">
-    
-    <!-- rss --><!-- hexo-inject:begin --><!-- hexo-inject:end -->
-    
-    
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, follow">
+  <title>A direct method for trajectory optimization of rigid bodies through contact</title>
+  <link rel="icon" href="../assets/favicon.ico">
+  <link rel="stylesheet" href="../assets/style.css">
+  <link rel="stylesheet" href="../assets/katex.css">
 </head>
 
-<body class="max-width mx-auto px3 ltr">    
-    <!-- hexo-inject:begin --><!-- hexo-inject:end --><div class="content index py4">
-        
-          <header id="header">
-  <a href="/">
-  
-    
-      <div id="logo" style="background-image: url(/images/logo.png);"></div>
-    
-  
-    <div id="title">
-      <h1>Yuechuan&#39;s Blog</h1>
-    </div>
-  </a>
-  <div id="nav">
-    <ul>
-      <li class="icon">
-        <a href="#"><i class="fas fa-bars fa-2x"></i></a>
-      </li>
-       
-        <li><a href="/">Home</a></li>
-       
-        <li><a href="/about/">About</a></li>
-       
-        <li><a href="/archives/">Writing</a></li>
-       
-        <li><a href="/categories/">Category</a></li>
-       
-        <li><a href="/links/">Links</a></li>
-       
-        <li><a href="/notes/">Notes</a></li>
-       
-        <li><a href="/reading/">Reading</a></li>
-      
-    </ul>
-  </div>
-</header>
-
-        
-        <article class="post" itemscope="" itemtype="http://schema.org/BlogPosting">
-  
-
-  <div class="content" itemprop="articleBody">
-      
-          <blockquote>
-<p>Posa, Michael, Cecilia Cantu, and Russ Tedrake. “<a href="http://groups.csail.mit.edu/robotics-center/public_papers/Posa13.pdf" target="_blank" rel="noopener">A direct method for trajectory optimization of rigid bodies through contact.</a>“ <em>The International Journal of Robotics Research</em> 33.1 (2014): 69-81.</p>
+<body class="max-width mx-auto px3">
+  <div class="content index py4">
+    <article class="post">
+      <div class="content"><details open class="spoiler" id="posa2014">
+<summary class="spoiler-title"><b><span class="read">♥ </span>A direct method for trajectory optimization of rigid bodies through contact</b> [<i>Posa, Cantu, Tedrake</i>, 2014]</summary>
+<div class="spoiler-content"><blockquote>
+<p>Posa, Michael, Cecilia Cantu, and Russ Tedrake. &quot;<a target="_blank" rel="noopener noreferrer" href="http://groups.csail.mit.edu/robotics-center/public_papers/Posa13.pdf">A direct method for trajectory optimization of rigid bodies through contact.</a>&quot; <em>The International Journal of Robotics Research</em> 33.1 (2014): 69-81.</p>
 </blockquote>
-<p>Trajectory optimization of multiple rigid bodies system undergoing inelastic collisions and subject to Coulomb’s friction. Contact constraints are formulated using the complementarity conditions. However, the contact forces $\boldsymbol{\lambda}$ are treated as optimization parameters, which is similiar to how direct methods treat the state evolution implicitly. This allows the optimizer automatically choose the contact modes and it is good for multi-contact manipulation.</p>
-<script type="math/tex; mode=display">
-\require{color}
-\begin{alignat}{2}
+<p>Trajectory optimization of multiple rigid bodies system undergoing inelastic collisions and subject to Coulomb’s friction. Contact constraints are formulated using the complementarity conditions. However, the contact forces <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="bold-italic">λ</mi></mrow><annotation encoding="application/x-tex">\boldsymbol{\lambda}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6944em;"></span><span class="mord"><span class="mord"><span class="mord boldsymbol">λ</span></span></span></span></span></span> are treated as optimization parameters, which is similiar to how direct methods treat the state evolution implicitly. This allows the optimizer automatically choose the contact modes and it is good for multi-contact manipulation.
+<span class="katex-display"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mtable rowspacing="0.25em" columnalign="right left right left" columnspacing="0em"><mtr><mtd class ="mtr-glue"></mtd><mtd><mstyle scriptlevel="0" displaystyle="true"><mrow><munder><mrow><mi>min</mi><mo>⁡</mo></mrow><mrow><mi>h</mi><mo separator="true">,</mo><mi mathvariant="bold-italic">x</mi><mo separator="true">,</mo><mi mathvariant="bold-italic">u</mi><mo separator="true">,</mo><mi mathvariant="bold-italic">λ</mi></mrow></munder><mspace width="1em"/></mrow></mstyle></mtd><mtd><mstyle scriptlevel="0" displaystyle="true"><mrow><mrow></mrow><msub><mi>g</mi><mi>f</mi></msub><mo stretchy="false">(</mo><msub><mi>x</mi><mi>N</mi></msub><mo stretchy="false">)</mo><mo>+</mo><mi>h</mi><munderover><mo>∑</mo><mrow><mi>k</mi><mo>=</mo><mn>1</mn></mrow><mi>N</mi></munderover><mi>g</mi><mo stretchy="false">(</mo><msub><mi>x</mi><mrow><mi>k</mi><mo>−</mo><mn>1</mn></mrow></msub><mo separator="true">,</mo><msub><mi>u</mi><mi>k</mi></msub><mo stretchy="false">)</mo></mrow></mstyle></mtd><mtd class ="mtr-glue"></mtd><mtd class ="mml-eqn-num"></mtd></mtr><mtr><mtd class ="mtr-glue"></mtd><mtd><mstyle scriptlevel="0" displaystyle="true"><mrow><mtext>subject to</mtext><mspace width="1em"/></mrow></mstyle></mtd><mtd><mstyle scriptlevel="0" displaystyle="true"><mrow><mrow></mrow><mtext>robot dynamics, </mtext></mrow></mstyle></mtd><mtd class ="mtr-glue"></mtd><mtd class ="mml-eqn-num"></mtd></mtr><mtr><mtd class ="mtr-glue"></mtd><mtd><mstyle scriptlevel="0" displaystyle="true"><mrow></mrow></mstyle></mtd><mtd><mstyle scriptlevel="0" displaystyle="true"><mrow><mrow></mrow><msub><mi>q</mi><mrow><mi>k</mi><mo>+</mo><mn>1</mn></mrow></msub><mo>=</mo><msub><mi>q</mi><mi>k</mi></msub><mo>+</mo><mi>h</mi><msub><mover accent="true"><mi>q</mi><mo>˙</mo></mover><mrow><mi>k</mi><mo>+</mo><mn>1</mn></mrow></msub><mo separator="true">,</mo></mrow></mstyle></mtd><mtd class ="mtr-glue"></mtd><mtd class ="mml-eqn-num"></mtd></mtr><mtr><mtd class ="mtr-glue"></mtd><mtd><mstyle scriptlevel="0" displaystyle="true"><mrow></mrow></mstyle></mtd><mtd><mstyle scriptlevel="0" displaystyle="true"><mrow><mrow></mrow><mi>ϕ</mi><mo stretchy="false">(</mo><msub><mi>q</mi><mi>k</mi></msub><mo stretchy="false">)</mo><mo>≥</mo><mn>0</mn><mo separator="true">,</mo></mrow></mstyle></mtd><mtd><mstyle scriptlevel="0" displaystyle="true"><mrow></mrow></mstyle></mtd><mtd><mstyle scriptlevel="0" displaystyle="true"><mrow><mrow></mrow><mtext>(joint limits and no contact penetration)</mtext></mrow></mstyle></mtd><mtd class ="mtr-glue"></mtd><mtd class ="mml-eqn-num"></mtd></mtr><mtr><mtd class ="mtr-glue"></mtd><mtd><mstyle scriptlevel="0" displaystyle="true"><mrow></mrow></mstyle></mtd><mtd><mstyle scriptlevel="0" displaystyle="true"><mrow><mrow></mrow><msubsup><mi>λ</mi><mrow><mi>k</mi><mo separator="true">,</mo><mi>x</mi></mrow><mi>i</mi></msubsup><mo>≥</mo><mn>0</mn><mo separator="true">,</mo></mrow></mstyle></mtd><mtd><mstyle scriptlevel="0" displaystyle="true"><mrow></mrow></mstyle></mtd><mtd><mstyle scriptlevel="0" displaystyle="true"><mrow><mrow></mrow><mtext>(pyramid friction cone, tangential component)</mtext></mrow></mstyle></mtd><mtd class ="mtr-glue"></mtd><mtd class ="mml-eqn-num"></mtd></mtr><mtr><mtd class ="mtr-glue"></mtd><mtd><mstyle scriptlevel="0" displaystyle="true"><mrow></mrow></mstyle></mtd><mtd><mstyle scriptlevel="0" displaystyle="true"><mrow><mrow></mrow><mi>μ</mi><msub><mi>λ</mi><mrow><mi>k</mi><mo separator="true">,</mo><mi>z</mi></mrow></msub><mo>−</mo><munderover><mo>∑</mo><mi>i</mi><mi>d</mi></munderover><msubsup><mi>λ</mi><mrow><mi>k</mi><mo separator="true">,</mo><mi>x</mi></mrow><mi>i</mi></msubsup><mo>≥</mo><mn>0</mn></mrow></mstyle></mtd><mtd><mstyle scriptlevel="0" displaystyle="true"><mrow></mrow></mstyle></mtd><mtd><mstyle scriptlevel="0" displaystyle="true"><mrow><mrow></mrow><mtext>(Coulomb’s friction law)</mtext></mrow></mstyle></mtd><mtd class ="mtr-glue"></mtd><mtd class ="mml-eqn-num"></mtd></mtr><mtr><mtd class ="mtr-glue"></mtd><mtd><mstyle scriptlevel="0" displaystyle="true"><mrow></mrow></mstyle></mtd><mtd><mstyle scriptlevel="0" displaystyle="true"><mrow><mrow></mrow><msub><mi>γ</mi><mi>k</mi></msub><mo>+</mo><mi>ψ</mi><mo stretchy="false">(</mo><msub><mi>q</mi><mi>k</mi></msub><mo separator="true">,</mo><msub><mover accent="true"><mi>q</mi><mo>˙</mo></mover><mi>k</mi></msub><msup><mo stretchy="false">)</mo><mi mathvariant="normal">⊤</mi></msup><msup><mi>D</mi><mi>i</mi></msup><mo>≥</mo><mn>0</mn><mo separator="true">,</mo></mrow></mstyle></mtd><mtd><mstyle scriptlevel="0" displaystyle="true"><mrow></mrow></mstyle></mtd><mtd><mstyle scriptlevel="0" displaystyle="true"><mrow><mrow></mrow><mrow><mtext>(slack variable </mtext><mstyle scriptlevel="0" displaystyle="false"><mi>γ</mi></mstyle><mtext>, relative velocity magnitude)</mtext></mrow></mrow></mstyle></mtd><mtd class ="mtr-glue"></mtd><mtd class ="mml-eqn-num"></mtd></mtr><mtr><mtd class ="mtr-glue"></mtd><mtd><mstyle scriptlevel="0" displaystyle="true"><mrow></mrow></mstyle></mtd><mtd><mstyle scriptlevel="0" displaystyle="true"><mrow><mrow></mrow><mo fence="false" stretchy="true" minsize="1.8em" maxsize="1.8em">(</mo><mi>μ</mi><msub><mi>λ</mi><mrow><mi>k</mi><mo separator="true">,</mo><mi>z</mi></mrow></msub><mo>−</mo><munderover><mo>∑</mo><mi>i</mi><mi>d</mi></munderover><msubsup><mi>λ</mi><mrow><mi>k</mi><mo separator="true">,</mo><mi>x</mi></mrow><mi>i</mi></msubsup><mo fence="false" stretchy="true" minsize="1.8em" maxsize="1.8em">)</mo><msub><mi>γ</mi><mi>k</mi></msub><mo>=</mo><mn>0</mn><mo separator="true">,</mo></mrow></mstyle></mtd><mtd><mstyle scriptlevel="0" displaystyle="true"><mrow></mrow></mstyle></mtd><mtd><mstyle scriptlevel="0" displaystyle="true"><mrow><mrow></mrow><mtext>(if sliding, frictional force must on the edge)</mtext></mrow></mstyle></mtd><mtd class ="mtr-glue"></mtd><mtd class ="mml-eqn-num"></mtd></mtr><mtr><mtd class ="mtr-glue"></mtd><mtd><mstyle scriptlevel="0" displaystyle="true"><mrow></mrow></mstyle></mtd><mtd><mstyle scriptlevel="0" displaystyle="true"><mrow><mrow></mrow><mo fence="false" stretchy="true" minsize="1.8em" maxsize="1.8em">(</mo><msub><mi>γ</mi><mi>k</mi></msub><mo>+</mo><mi>ψ</mi><mo stretchy="false">(</mo><msub><mi>q</mi><mi>k</mi></msub><mo separator="true">,</mo><msub><mover accent="true"><mi>q</mi><mo>˙</mo></mover><mi>k</mi></msub><msup><mo stretchy="false">)</mo><mi mathvariant="normal">⊤</mi></msup><msup><mi>D</mi><mi>i</mi></msup><mo fence="false" stretchy="true" minsize="1.8em" maxsize="1.8em">)</mo><msubsup><mi>λ</mi><mrow><mi>k</mi><mo separator="true">,</mo><mi>x</mi></mrow><mi>i</mi></msubsup><mo>=</mo><mn>0.</mn><mspace width="1em"/></mrow></mstyle></mtd><mtd class ="mtr-glue"></mtd><mtd class ="mml-eqn-num"></mtd></mtr></mtable><annotation encoding="application/x-tex">\begin{alignat}{2}
 \min_{h, \boldsymbol{x}, \boldsymbol{u}, \boldsymbol{\lambda}} \quad 
-& g_f(x_N) + h \sum_{k=1}^N g(x_{k-1}, u_k) \\
+&amp; g_f(x_N) + h \sum_{k=1}^N g(x_{k-1}, u_k) \\
 \text{subject to} \quad
-& \text{robot dynamics, } \\
-& q_{k+1} = q_k + h \dot{q}_{k+1}, \\
-& \phi(q_k) \geq 0,  &&\text{(joint limits and no contact penetration)} \\
-& \lambda_{k, x}^i \geq 0, && \text{(pyramid friction cone, tangential component)} \\
-& \mu \lambda_{k, z} - \sum_i^d \lambda_{k, x}^i \geq 0 && \text{(Coulomb's friction law)} \\
-& \gamma_k + \psi(q_k, \dot{q}_k)^\top D^i \geq 0, && \text{(slack variable $\gamma$, relative velocity magnitude)} \\
-& \Big(\mu \lambda_{k, z} - \sum_i^d \lambda_{k, x}^i \Big) \gamma_k = 0, && \text{(if sliding, frictional force must on the edge)} \\
-& \Big(\gamma_k + \psi(q_k, \dot{q}_k)^\top D^i\Big) \lambda_{k, x}^i = 0. \quad
-\end{alignat}</script><link rel="stylesheet" href="/css/spoiler.css" type="text/css"><script src="/js/spoiler.js" type="text/javascript" async></script>
-        
+&amp; \text{robot dynamics, } \\
+&amp; q_{k+1} = q_k + h \dot{q}_{k+1}, \\
+&amp; \phi(q_k) \geq 0,  &amp;&amp;\text{(joint limits and no contact penetration)} \\
+&amp; \lambda_{k, x}^i \geq 0, &amp;&amp; \text{(pyramid friction cone, tangential component)} \\
+&amp; \mu \lambda_{k, z} - \sum_i^d \lambda_{k, x}^i \geq 0 &amp;&amp; \text{(Coulomb&#x27;s friction law)} \\
+&amp; \gamma_k + \psi(q_k, \dot{q}_k)^\top D^i \geq 0, &amp;&amp; \text{(slack variable $\gamma$, relative velocity magnitude)} \\
+&amp; \Big(\mu \lambda_{k, z} - \sum_i^d \lambda_{k, x}^i \Big) \gamma_k = 0, &amp;&amp; \text{(if sliding, frictional force must on the edge)} \\
+&amp; \Big(\gamma_k + \psi(q_k, \dot{q}_k)^\top D^i\Big) \lambda_{k, x}^i = 0. \quad
+\end{alignat}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:19.6749em;vertical-align:-9.5875em;"></span><span class="mtable"><span class="col-align-r"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:10.0875em;"><span style="top:-12.0952em;"><span class="pstrut" style="height:3.8361em;"></span><span class="mord"><span class="mop op-limits"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.6679em;"><span style="top:-2.3479em;margin-left:0em;"><span class="pstrut" style="height:3em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mathnormal mtight">h</span><span class="mpunct mtight">,</span><span class="mord mtight"><span class="mord mtight"><span class="mord boldsymbol mtight">x</span></span></span><span class="mpunct mtight">,</span><span class="mord mtight"><span class="mord mtight"><span class="mord boldsymbol mtight">u</span></span></span><span class="mpunct mtight">,</span><span class="mord mtight"><span class="mord mtight"><span class="mord boldsymbol mtight">λ</span></span></span></span></span></span><span style="top:-3em;"><span class="pstrut" style="height:3em;"></span><span><span class="mop">min</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.8882em;"><span></span></span></span></span></span><span class="mspace" style="margin-right:1em;"></span></span></span><span style="top:-9.6531em;"><span class="pstrut" style="height:3.8361em;"></span><span class="mord"><span class="mord text"><span class="mord">subject to</span></span><span class="mspace" style="margin-right:1em;"></span></span></span><span style="top:-8.1531em;"><span class="pstrut" style="height:3.8361em;"></span><span class="mord"></span></span><span style="top:-6.6531em;"><span class="pstrut" style="height:3.8361em;"></span><span class="mord"></span></span><span style="top:-5.1185em;"><span class="pstrut" style="height:3.8361em;"></span><span class="mord"></span></span><span style="top:-2.5992em;"><span class="pstrut" style="height:3.8361em;"></span><span class="mord"></span></span><span style="top:-0.1225em;"><span class="pstrut" style="height:3.8361em;"></span><span class="mord"></span></span><span style="top:2.3737em;"><span class="pstrut" style="height:3.8361em;"></span><span class="mord"></span></span><span style="top:5.1013em;"><span class="pstrut" style="height:3.8361em;"></span><span class="mord"></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:9.5875em;"><span></span></span></span></span></span><span class="col-align-l"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:10.0875em;"><span style="top:-12.0952em;"><span class="pstrut" style="height:3.8361em;"></span><span class="mord"><span class="mord"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.0359em;">g</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3361em;"><span style="top:-2.55em;margin-left:-0.0359em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight" style="margin-right:0.1076em;">f</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.2861em;"><span></span></span></span></span></span></span><span class="mopen">(</span><span class="mord"><span class="mord mathnormal">x</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3283em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight" style="margin-right:0.109em;">N</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mclose">)</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mord mathnormal">h</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mop op-limits"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:1.8283em;"><span style="top:-1.8479em;margin-left:0em;"><span class="pstrut" style="height:3.05em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mathnormal mtight" style="margin-right:0.0315em;">k</span><span class="mrel mtight">=</span><span class="mord mtight">1</span></span></span></span><span style="top:-3.05em;"><span class="pstrut" style="height:3.05em;"></span><span><span class="mop op-symbol large-op">∑</span></span></span><span style="top:-4.3em;margin-left:0em;"><span class="pstrut" style="height:3.05em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight" style="margin-right:0.109em;">N</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:1.3021em;"><span></span></span></span></span></span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord mathnormal" style="margin-right:0.0359em;">g</span><span class="mopen">(</span><span class="mord"><span class="mord mathnormal">x</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3361em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mathnormal mtight" style="margin-right:0.0315em;">k</span><span class="mbin mtight">−</span><span class="mord mtight">1</span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.2083em;"><span></span></span></span></span></span></span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord"><span class="mord mathnormal">u</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3361em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight" style="margin-right:0.0315em;">k</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mclose">)</span></span></span><span style="top:-9.6531em;"><span class="pstrut" style="height:3.8361em;"></span><span class="mord"><span class="mord"></span><span class="mord text"><span class="mord">robot dynamics, </span></span></span></span><span style="top:-8.1531em;"><span class="pstrut" style="height:3.8361em;"></span><span class="mord"><span class="mord"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.0359em;">q</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3361em;"><span style="top:-2.55em;margin-left:-0.0359em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mathnormal mtight" style="margin-right:0.0315em;">k</span><span class="mbin mtight">+</span><span class="mord mtight">1</span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.2083em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.0359em;">q</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3361em;"><span style="top:-2.55em;margin-left:-0.0359em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight" style="margin-right:0.0315em;">k</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mord mathnormal">h</span><span class="mord"><span class="mord accent"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.6679em;"><span style="top:-3em;"><span class="pstrut" style="height:3em;"></span><span class="mord mathnormal" style="margin-right:0.0359em;">q</span></span><span style="top:-3em;"><span class="pstrut" style="height:3em;"></span><span class="accent-body" style="left:-0.0556em;"><span class="mord">˙</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.1944em;"><span></span></span></span></span></span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3361em;"><span style="top:-2.55em;margin-left:-0.0359em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mathnormal mtight" style="margin-right:0.0315em;">k</span><span class="mbin mtight">+</span><span class="mord mtight">1</span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.2083em;"><span></span></span></span></span></span></span><span class="mpunct">,</span></span></span><span style="top:-6.6531em;"><span class="pstrut" style="height:3.8361em;"></span><span class="mord"><span class="mord"></span><span class="mord mathnormal">ϕ</span><span class="mopen">(</span><span class="mord"><span class="mord mathnormal" style="margin-right:0.0359em;">q</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3361em;"><span style="top:-2.55em;margin-left:-0.0359em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight" style="margin-right:0.0315em;">k</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mclose">)</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">≥</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mord">0</span><span class="mpunct">,</span></span></span><span style="top:-5.1185em;"><span class="pstrut" style="height:3.8361em;"></span><span class="mord"><span class="mord"></span><span class="mord"><span class="mord mathnormal">λ</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.8747em;"><span style="top:-2.453em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mathnormal mtight" style="margin-right:0.0315em;">k</span><span class="mpunct mtight">,</span><span class="mord mathnormal mtight">x</span></span></span></span><span style="top:-3.113em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight">i</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.3831em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">≥</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mord">0</span><span class="mpunct">,</span></span></span><span style="top:-2.5992em;"><span class="pstrut" style="height:3.8361em;"></span><span class="mord"><span class="mord"></span><span class="mord mathnormal">μ</span><span class="mord"><span class="mord mathnormal">λ</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3361em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mathnormal mtight" style="margin-right:0.0315em;">k</span><span class="mpunct mtight">,</span><span class="mord mathnormal mtight" style="margin-right:0.044em;">z</span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.2861em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">−</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mop op-limits"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:1.8361em;"><span style="top:-1.8723em;margin-left:0em;"><span class="pstrut" style="height:3.05em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight">i</span></span></span><span style="top:-3.05em;"><span class="pstrut" style="height:3.05em;"></span><span><span class="mop op-symbol large-op">∑</span></span></span><span style="top:-4.3em;margin-left:0em;"><span class="pstrut" style="height:3.05em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight">d</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:1.2777em;"><span></span></span></span></span></span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord"><span class="mord mathnormal">λ</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.8747em;"><span style="top:-2.453em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mathnormal mtight" style="margin-right:0.0315em;">k</span><span class="mpunct mtight">,</span><span class="mord mathnormal mtight">x</span></span></span></span><span style="top:-3.113em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight">i</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.3831em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">≥</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mord">0</span></span></span><span style="top:-0.1225em;"><span class="pstrut" style="height:3.8361em;"></span><span class="mord"><span class="mord"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.0556em;">γ</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3361em;"><span style="top:-2.55em;margin-left:-0.0556em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight" style="margin-right:0.0315em;">k</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mord mathnormal" style="margin-right:0.0359em;">ψ</span><span class="mopen">(</span><span class="mord"><span class="mord mathnormal" style="margin-right:0.0359em;">q</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3361em;"><span style="top:-2.55em;margin-left:-0.0359em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight" style="margin-right:0.0315em;">k</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord"><span class="mord accent"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.6679em;"><span style="top:-3em;"><span class="pstrut" style="height:3em;"></span><span class="mord mathnormal" style="margin-right:0.0359em;">q</span></span><span style="top:-3em;"><span class="pstrut" style="height:3em;"></span><span class="accent-body" style="left:-0.0556em;"><span class="mord">˙</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.1944em;"><span></span></span></span></span></span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3361em;"><span style="top:-2.55em;margin-left:-0.0359em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight" style="margin-right:0.0315em;">k</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mclose"><span class="mclose">)</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8991em;"><span style="top:-3.113em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight">⊤</span></span></span></span></span></span></span></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.0278em;">D</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8747em;"><span style="top:-3.113em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight">i</span></span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">≥</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mord">0</span><span class="mpunct">,</span></span></span><span style="top:2.3737em;"><span class="pstrut" style="height:3.8361em;"></span><span class="mord"><span class="mord"></span><span class="mord"><span class="delimsizing size2">(</span></span><span class="mord mathnormal">μ</span><span class="mord"><span class="mord mathnormal">λ</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3361em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mathnormal mtight" style="margin-right:0.0315em;">k</span><span class="mpunct mtight">,</span><span class="mord mathnormal mtight" style="margin-right:0.044em;">z</span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.2861em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">−</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mop op-limits"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:1.8361em;"><span style="top:-1.8723em;margin-left:0em;"><span class="pstrut" style="height:3.05em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight">i</span></span></span><span style="top:-3.05em;"><span class="pstrut" style="height:3.05em;"></span><span><span class="mop op-symbol large-op">∑</span></span></span><span style="top:-4.3em;margin-left:0em;"><span class="pstrut" style="height:3.05em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight">d</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:1.2777em;"><span></span></span></span></span></span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord"><span class="mord mathnormal">λ</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.8747em;"><span style="top:-2.453em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mathnormal mtight" style="margin-right:0.0315em;">k</span><span class="mpunct mtight">,</span><span class="mord mathnormal mtight">x</span></span></span></span><span style="top:-3.113em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight">i</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.3831em;"><span></span></span></span></span></span></span><span class="mord"><span class="delimsizing size2">)</span></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.0556em;">γ</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3361em;"><span style="top:-2.55em;margin-left:-0.0556em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight" style="margin-right:0.0315em;">k</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mord">0</span><span class="mpunct">,</span></span></span><span style="top:5.1013em;"><span class="pstrut" style="height:3.8361em;"></span><span class="mord"><span class="mord"></span><span class="mord"><span class="delimsizing size2">(</span></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.0556em;">γ</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3361em;"><span style="top:-2.55em;margin-left:-0.0556em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight" style="margin-right:0.0315em;">k</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mord mathnormal" style="margin-right:0.0359em;">ψ</span><span class="mopen">(</span><span class="mord"><span class="mord mathnormal" style="margin-right:0.0359em;">q</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3361em;"><span style="top:-2.55em;margin-left:-0.0359em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight" style="margin-right:0.0315em;">k</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord"><span class="mord accent"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.6679em;"><span style="top:-3em;"><span class="pstrut" style="height:3em;"></span><span class="mord mathnormal" style="margin-right:0.0359em;">q</span></span><span style="top:-3em;"><span class="pstrut" style="height:3em;"></span><span class="accent-body" style="left:-0.0556em;"><span class="mord">˙</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.1944em;"><span></span></span></span></span></span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3361em;"><span style="top:-2.55em;margin-left:-0.0359em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight" style="margin-right:0.0315em;">k</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mclose"><span class="mclose">)</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8991em;"><span style="top:-3.113em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight">⊤</span></span></span></span></span></span></span></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.0278em;">D</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8747em;"><span style="top:-3.113em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight">i</span></span></span></span></span></span></span></span><span class="mord"><span class="delimsizing size2">)</span></span><span class="mord"><span class="mord mathnormal">λ</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.8747em;"><span style="top:-2.453em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mathnormal mtight" style="margin-right:0.0315em;">k</span><span class="mpunct mtight">,</span><span class="mord mathnormal mtight">x</span></span></span></span><span style="top:-3.113em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight">i</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.3831em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mord">0.</span><span class="mspace" style="margin-right:1em;"></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:9.5875em;"><span></span></span></span></span></span><span class="col-align-r"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:3.657em;"><span style="top:-6.6531em;"><span class="pstrut" style="height:3.8361em;"></span><span class="mord"></span></span><span style="top:-5.1185em;"><span class="pstrut" style="height:3.8361em;"></span><span class="mord"></span></span><span style="top:-2.5992em;"><span class="pstrut" style="height:3.8361em;"></span><span class="mord"></span></span><span style="top:-0.1225em;"><span class="pstrut" style="height:3.8361em;"></span><span class="mord"></span></span><span style="top:2.3737em;"><span class="pstrut" style="height:3.8361em;"></span><span class="mord"></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:7.7874em;"><span></span></span></span></span></span><span class="col-align-l"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:3.657em;"><span style="top:-6.6531em;"><span class="pstrut" style="height:3.8361em;"></span><span class="mord"><span class="mord"></span><span class="mord text"><span class="mord">(joint limits and no contact penetration)</span></span></span></span><span style="top:-5.1185em;"><span class="pstrut" style="height:3.8361em;"></span><span class="mord"><span class="mord"></span><span class="mord text"><span class="mord">(pyramid friction cone, tangential component)</span></span></span></span><span style="top:-2.5992em;"><span class="pstrut" style="height:3.8361em;"></span><span class="mord"><span class="mord"></span><span class="mord text"><span class="mord">(Coulomb’s friction law)</span></span></span></span><span style="top:-0.1225em;"><span class="pstrut" style="height:3.8361em;"></span><span class="mord"><span class="mord"></span><span class="mord text"><span class="mord">(slack variable </span><span class="mord mathnormal" style="margin-right:0.0556em;">γ</span><span class="mord">, relative velocity magnitude)</span></span></span></span><span style="top:2.3737em;"><span class="pstrut" style="height:3.8361em;"></span><span class="mord"><span class="mord"></span><span class="mord text"><span class="mord">(if sliding, frictional force must on the edge)</span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:7.7874em;"><span></span></span></span></span></span></span></span><span class="tag"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:10.0875em;"><span style="top:-12.0952em;"><span class="pstrut" style="height:3.8361em;"></span><span class="eqn-num"></span></span><span style="top:-9.6531em;"><span class="pstrut" style="height:3.8361em;"></span><span class="eqn-num"></span></span><span style="top:-8.1531em;"><span class="pstrut" style="height:3.8361em;"></span><span class="eqn-num"></span></span><span style="top:-6.6531em;"><span class="pstrut" style="height:3.8361em;"></span><span class="eqn-num"></span></span><span style="top:-5.1185em;"><span class="pstrut" style="height:3.8361em;"></span><span class="eqn-num"></span></span><span style="top:-2.5992em;"><span class="pstrut" style="height:3.8361em;"></span><span class="eqn-num"></span></span><span style="top:-0.1225em;"><span class="pstrut" style="height:3.8361em;"></span><span class="eqn-num"></span></span><span style="top:2.3737em;"><span class="pstrut" style="height:3.8361em;"></span><span class="eqn-num"></span></span><span style="top:5.1013em;"><span class="pstrut" style="height:3.8361em;"></span><span class="eqn-num"></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:9.5875em;"><span></span></span></span></span></span></span></span></span></p>
+</div>
+</details></div>
+    </article>
+    <footer id="footer">
+      <div class="footer-right"><a href="../index.html">Notes</a></div>
+    </footer>
   </div>
-</article>
-
-        
-        <footer id="footer">
-  <div class="footer-left">
-    Copyright &copy; 2021 Yuechuan Xue
-  </div>
-  <div class="footer-right">
-    <nav>
-      <ul>
-         
-          <li><a href="/">Home</a></li>
-         
-          <li><a href="/about/">About</a></li>
-         
-          <li><a href="/archives/">Writing</a></li>
-         
-          <li><a href="/categories/">Category</a></li>
-         
-          <li><a href="/links/">Links</a></li>
-         
-          <li><a href="/notes/">Notes</a></li>
-         
-          <li><a href="/reading/">Reading</a></li>
-        
-      </ul>
-    </nav>
-  </div>
-</footer>
-
-    </div>
- <script type="text/x-mathjax-config">
-    MathJax.Hub.Config({
-        tex2jax: {
-            inlineMath: [ ["$","$"], ["\\(","\\)"] ],
-            skipTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code'],
-            processEscapes: true
-        },
-        TeX: {
-            Macros: {
-                ab: "\\boldsymbol{a}",
-                bb: "\\boldsymbol{b}",
-                cb: "\\boldsymbol{c}",
-                db: "\\boldsymbol{d}",
-                eb: "\\boldsymbol{e}",
-                fb: "\\boldsymbol{f}",
-                gb: "\\boldsymbol{g}",
-                hb: "\\boldsymbol{h}",
-                ib: "\\boldsymbol{i}",
-                jb: "\\boldsymbol{j}",
-                kb: "\\boldsymbol{k}",
-                lb: "\\boldsymbol{l}",
-                mb: "\\boldsymbol{m}",
-                nb: "\\boldsymbol{n}",
-                ob: "\\boldsymbol{o}",
-                pb: "\\boldsymbol{p}",
-                qb: "\\boldsymbol{q}",
-                rb: "\\boldsymbol{r}",
-                sb: "\\boldsymbol{s}",
-                tb: "\\boldsymbol{t}",
-                ub: "\\boldsymbol{u}",
-                vb: "\\boldsymbol{v}",
-                wb: "\\boldsymbol{w}",
-                xb: "\\boldsymbol{x}",
-                yb: "\\boldsymbol{y}",
-                zb: "\\boldsymbol{z}",
-                abdot: "\\dot{\\boldsymbol{a}}",
-                bbdot: "\\dot{\\boldsymbol{b}}",
-                cbdot: "\\dot{\\boldsymbol{c}}",
-                dbdot: "\\dot{\\boldsymbol{d}}",
-                ebdot: "\\dot{\\boldsymbol{e}}",
-                fbdot: "\\dot{\\boldsymbol{f}}",
-                gbdot: "\\dot{\\boldsymbol{g}}",
-                hbdot: "\\dot{\\boldsymbol{h}}",
-                ibdot: "\\dot{\\boldsymbol{i}}",
-                jbdot: "\\dot{\\boldsymbol{j}}",
-                kbdot: "\\dot{\\boldsymbol{k}}",
-                lbdot: "\\dot{\\boldsymbol{l}}",
-                mbdot: "\\dot{\\boldsymbol{m}}",
-                nbdot: "\\dot{\\boldsymbol{n}}",
-                obdot: "\\dot{\\boldsymbol{o}}",
-                pbdot: "\\dot{\\boldsymbol{p}}",
-                qbdot: "\\dot{\\boldsymbol{q}}",
-                rbdot: "\\dot{\\boldsymbol{r}}",
-                sbdot: "\\dot{\\boldsymbol{s}}",
-                tbdot: "\\dot{\\boldsymbol{t}}",
-                ubdot: "\\dot{\\boldsymbol{u}}",
-                vbdot: "\\dot{\\boldsymbol{v}}",
-                wbdot: "\\dot{\\boldsymbol{w}}",
-                xbdot: "\\dot{\\boldsymbol{x}}",
-                ybdot: "\\dot{\\boldsymbol{y}}",
-                zbdot: "\\dot{\\boldsymbol{z}}",
-                abbar: "\\bar{\\boldsymbol{a}}",
-                bbbar: "\\bar{\\boldsymbol{b}}",
-                cbbar: "\\bar{\\boldsymbol{c}}",
-                dbbar: "\\bar{\\boldsymbol{d}}",
-                ebbar: "\\bar{\\boldsymbol{e}}",
-                fbbar: "\\bar{\\boldsymbol{f}}",
-                gbbar: "\\bar{\\boldsymbol{g}}",
-                hbbar: "\\bar{\\boldsymbol{h}}",
-                ibbar: "\\bar{\\boldsymbol{i}}",
-                jbbar: "\\bar{\\boldsymbol{j}}",
-                kbbar: "\\bar{\\boldsymbol{k}}",
-                lbbar: "\\bar{\\boldsymbol{l}}",
-                mbbar: "\\bar{\\boldsymbol{m}}",
-                nbbar: "\\bar{\\boldsymbol{n}}",
-                obbar: "\\bar{\\boldsymbol{o}}",
-                pbbar: "\\bar{\\boldsymbol{p}}",
-                qbbar: "\\bar{\\boldsymbol{q}}",
-                rbbar: "\\bar{\\boldsymbol{r}}",
-                sbbar: "\\bar{\\boldsymbol{s}}",
-                tbbar: "\\bar{\\boldsymbol{t}}",
-                ubbar: "\\bar{\\boldsymbol{u}}",
-                vbbar: "\\bar{\\boldsymbol{v}}",
-                wbbar: "\\bar{\\boldsymbol{w}}",
-                xbbar: "\\bar{\\boldsymbol{x}}",
-                ybbar: "\\bar{\\boldsymbol{y}}",
-                zbbar: "\\bar{\\boldsymbol{z}}",
-                abhat: "\\hat{\\boldsymbol{a}}",
-                bbhat: "\\hat{\\boldsymbol{b}}",
-                cbhat: "\\hat{\\boldsymbol{c}}",
-                dbhat: "\\hat{\\boldsymbol{d}}",
-                ebhat: "\\hat{\\boldsymbol{e}}",
-                fbhat: "\\hat{\\boldsymbol{f}}",
-                gbhat: "\\hat{\\boldsymbol{g}}",
-                hbhat: "\\hat{\\boldsymbol{h}}",
-                ibhat: "\\hat{\\boldsymbol{i}}",
-                jbhat: "\\hat{\\boldsymbol{j}}",
-                kbhat: "\\hat{\\boldsymbol{k}}",
-                lbhat: "\\hat{\\boldsymbol{l}}",
-                mbhat: "\\hat{\\boldsymbol{m}}",
-                nbhat: "\\hat{\\boldsymbol{n}}",
-                obhat: "\\hat{\\boldsymbol{o}}",
-                pbhat: "\\hat{\\boldsymbol{p}}",
-                qbhat: "\\hat{\\boldsymbol{q}}",
-                rbhat: "\\hat{\\boldsymbol{r}}",
-                sbhat: "\\hat{\\boldsymbol{s}}",
-                tbhat: "\\hat{\\boldsymbol{t}}",
-                ubhat: "\\hat{\\boldsymbol{u}}",
-                vbhat: "\\hat{\\boldsymbol{v}}",
-                wbhat: "\\hat{\\boldsymbol{w}}",
-                xbhat: "\\hat{\\boldsymbol{x}}",
-                ybhat: "\\hat{\\boldsymbol{y}}",
-                zbhat: "\\hat{\\boldsymbol{z}}",
-                alphab: "\\boldsymbol{\\alpha}",
-                betab: "\\boldsymbol{\\beta}",
-                gammab: "\\boldsymbol{\\gamma}",
-                deltab: "\\boldsymbol{\\delta}",
-                epsilonb: "\\boldsymbol{\\epsilon}",
-                zetab: "\\boldsymbol{\\zeta}",
-                etab: "\\boldsymbol{\\eta}",
-                thetab: "\\boldsymbol{\\theta}",
-                iotab: "\\boldsymbol{\\iota}",
-                kappab: "\\boldsymbol{\\kappa}",
-                lambdab: "\\boldsymbol{\\lambda}",
-                mub: "\\boldsymbol{\\mu}",
-                nub: "\\boldsymbol{\\nu}",
-                xib: "\\boldsymbol{\\xi}",
-                omikronb: "\\boldsymbol{\\omikron}",
-                pib: "\\boldsymbol{\\pi}",
-                rhob: "\\boldsymbol{\\rho}",
-                sigmab: "\\boldsymbol{\\sigma}",
-                taub: "\\boldsymbol{\\tau}",
-                upsilionb: "\\boldsymbol{\\upsilion}",
-                phib: "\\boldsymbol{\\phi}",
-                hib: "\\boldsymbol{\\hi}",
-                psib: "\\boldsymbol{\\psi}",
-                omegab: "\\boldsymbol{\\omega}",
-                bold: ["{\\boldsymbol #1}",1]
-            }
-        }
-    });
-    MathJax.Hub.Queue(function() {
-        var all = MathJax.Hub.getAllJax();
-        for (var i = 0; i < all.length; ++i)
-            all[i].SourceElement().parentNode.className += ' has-jax';
-    });
-</script>
-<script src="https://cdn.mathjax.org/mathjax/latest/MathJax.js?config=TeX-AMS-MML_HTMLorMML"></script><!-- hexo-inject:begin --><!-- hexo-inject:end -->
 </body>
+
 </html>
-<!-- styles -->
-<link rel="stylesheet" href="/lib/font-awesome/css/all.min.css">
-<link rel="stylesheet" href="/lib/justified-gallery/css/justifiedGallery.min.css">
-
-<!-- jquery -->
-<script src="/lib/jquery/jquery.min.js"></script>
-<script src="/lib/justified-gallery/js/jquery.justifiedGallery.min.js"></script>
-<script src="/js/main.js"></script>
-<!-- search -->
-
-<!-- Google Analytics -->
-
-<!-- Baidu Analytics -->
-
-<!-- Disqus Comments -->
-
-

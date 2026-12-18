@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, follow">
+  <title>Dynamics and Simulation</title>
+  <link rel="icon" href="../../assets/favicon.ico">
+  <link rel="stylesheet" href="../../assets/style.css">
+  <link rel="stylesheet" href="../../assets/katex.css">
+</head>
+
+<body class="max-width mx-auto px3">
+  <div class="content index py4">
+    <article class="post">
+      <div class="content"><p><a href="../index.html">../</a></p><h1 id="Dynamics-and-Simulation">Dynamics and Simulation</h1>
+<details class="spoiler" id="chebotar2019">
+<summary class="spoiler-title"><b>Closing the Sim-to-Real Loop: Adapting Simulation Randomization with Real World Experience</b> [<i>Chebotar, et al.</i>, 2019]</summary>
+<div class="spoiler-content"></div>
+</details>
+<details class="spoiler" id="featherstone2000">
+<summary class="spoiler-title"><b>Robot dynamics: equations and algorithms</b> [<i>Featherstone</i>, 2000]</summary>
+<div class="spoiler-content"><blockquote>
+<p>Featherstone, Roy, and David Orin. &quot;<a target="_blank" rel="noopener noreferrer" href="https://homes.cs.washington.edu/~todorov/courses/amath533/FeatherstoneOrin00.pdf">Robot dynamics: equations and algorithms.</a>&quot; <em>Proceedings 2000 ICRA. Millennium Conference. IEEE International Conference on Robotics and Automation. Symposia Proceedings (Cat. No. 00CH37065)</em>. Vol. 1. IEEE, 2000.</p>
+</blockquote>
+</div>
+</details>
+<details class="spoiler" id="rickert2017a">
+<summary class="spoiler-title"><b><span class="read">♥ </span>Robotics Library: An Object-Oriented Approach to Robot Applications</b> [<i>Rickert, Gaschler</i>, 2017]</summary>
+<div class="spoiler-content"><blockquote>
+<p>Markus Rickert and Andre Gaschler. <a target="_blank" rel="noopener noreferrer" href="https://www.roboticslibrary.org/Rickert2017a.pdf">Robotics Library: An object-oriented approach to robot applications</a>. In <em>Proceedings of the IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)</em>, pages 733–740, Vancouver, BC, Canada, September 2017.</p>
+</blockquote>
+<h2 id="Robotics-Library">Robotics Library</h2>
+<img src="../../assets/figures/rickert2017a/structure.png" alt="structure" width="450" loading="lazy">
+
+<p>Features:</p>
+<ol>
+<li><p>Pure C++ library with consistent APIs</p>
+<p><em>Not a middleware like ROS.</em></p>
+</li>
+<li><p>Collision detection and visualization</p>
+</li>
+<li><p>Platform independent</p>
+</li>
+<li><p>Full real-time support</p>
+</li>
+</ol>
+<p>Robotics Library provides a large collection of robot planning and control software in one coherent whole. This library includes a collection of sampling-based planners, including RRT and PRM. RL makes some use of templates but largely depends on virtual classes and methods to adapt different robot systems.</p>
+<p><img src="../../assets/figures/rickert2017a/device.png" alt="Device"></p>
+</div>
+</details>
+<details class="spoiler" id="stewart2000">
+<summary class="spoiler-title"><b>An implicit time-stepping scheme for rigid body dynamics with Coulomb friction</b> [<i>Stewart, Trinkle</i>, 2000]</summary>
+<div class="spoiler-content"><blockquote>
+<p>Stewart, David, and Jeffrey C. Trinkle. &quot;<a target="_blank" rel="noopener noreferrer" href="https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=844054">An implicit time-stepping scheme for rigid body dynamics with coulomb friction.</a>&quot; Proceedings 2000 ICRA. Millennium Conference. IEEE International Conference on Robotics and Automation. Symposia Proceedings (Cat. No. 00CH37065). Vol. 1. IEEE, 2000.</p>
+</blockquote>
+</div>
+</details>
+<details class="spoiler" id="todorov2014">
+<summary class="spoiler-title"><b>Convex and analytically-invertible dynamics with contacts and constraints: Theory and implementation in MuJoCo</b> [<i>Todorov</i>, 2014]</summary>
+<div class="spoiler-content"><blockquote>
+<p>Todorov, Emanuel. &quot;<a target="_blank" rel="noopener noreferrer" href="http://www.mujoco.org/book/file/TodorovICRA14.pdf">Convex and analytically-invertible dynamics with contacts and constraints: Theory and implementation in MuJoCo.</a>&quot; <em>2014 IEEE International Conference on Robotics and Automation (ICRA)</em>. IEEE, 2014.</p>
+</blockquote>
+</div>
+</details>
+<details class="spoiler" id="trinkle1997">
+<summary class="spoiler-title"><b>On dynamic multi-rigid-body contact problems with coulomb friction</b> [<i>Trinkle, et al.</i>, 1997]</summary>
+<div class="spoiler-content"><blockquote>
+<p>Trinkle J, Pang J, Sudarsky S and Lo G (1997) &quot;On dynamic multi-rigid-body contact problems with coulomb friction.&quot; <em>ZAMM—Journal of Applied Mathematics and Mechanics</em> 77(4): 267–279.</p>
+</blockquote>
+</div>
+</details>
+<details class="spoiler" id="walker1982">
+<summary class="spoiler-title"><b><span class="read">♥ </span>Efficient dynamic computer simulation of robotic mechanisms</b> [<i>Walker et al.</i>, 1982]</summary>
+<div class="spoiler-content"><blockquote>
+<p>Walker, Michael W., and David E. Orin. &quot;<a target="_blank" rel="noopener noreferrer" href="https://dynamicsystems.asmedigitalcollection.asme.org/article.aspx?articleid=1403331">Efficient dynamic computer simulation of robotic mechanisms.</a>&quot; <em>Journal of Dynamic Systems, Measurement, and Control</em> 104.3 (1982): 205-211.</p>
+</blockquote>
+<p>Contact modeling has been accomplished in two significantly different ways. The first, with hard constraint mode, involves equation augmentation of the dynamic formulation using the constraint force equations (arising from acceleration constraints) and solving for the constraint forces in the process of solving for the accelerations in the system. As a result, when more than one leg is on the ground, a more complex closed-chain system results. </p>
+<p>A more realistic approach to modeling ground compliance can be achieved with a different approach using compliant constraints. Contact forces are computed that are only a function of the positions and velocities of the feet relative to the ground. Called the Decoupled Tree-Structure (DTS) Approach, this method models spring and dampers between the legs of the system and the ground as illustrated in Figure 1. By breaking the closed loops (through ground contacts) with the use of compliant contacts, the system is decoupled into a tree-structure (and hence its name). With this approach, differences in terrain conditions can be easily modeled by differences in spring and damper parameters which can even be nonlinear.</p>
+</div>
+</details></div>
+    </article>
+    <footer id="footer">
+      <div class="footer-right"><a href="../../index.html">Notes</a></div>
+    </footer>
+  </div>
+</body>
+
+</html>

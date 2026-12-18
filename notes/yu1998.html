@@ -1,100 +1,23 @@
-<!DOCTYPE html>
-<html lang=En>
-<head><meta name="generator" content="Hexo 3.8.0">
-    <!-- hexo-inject:begin --><!-- hexo-inject:end --><!-- so meta -->
-    <meta charset="utf-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="HandheldFriendly" content="True">
-    <meta name="robots" content="noindex">
-    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
-    <meta name="description" content="Yu, Yong, Kenichi Takeuchi, and Tsuneo Yoshikawa. “Optimization of robot hand power grasps.” Proceedings. 1998 IEEE International Conference on Robotics and Automation. Vol. 4. IEEE, 1998.  Problem:">
-<meta property="og:type" content="website">
-<meta property="og:title" content="Optimization of robot hand power grasp">
-<meta property="og:url" content="http://xueyuechuan.me/notes/yu1998.html">
-<meta property="og:site_name" content="Yuechuan&#39;s Blog">
-<meta property="og:description" content="Yu, Yong, Kenichi Takeuchi, and Tsuneo Yoshikawa. “Optimization of robot hand power grasps.” Proceedings. 1998 IEEE International Conference on Robotics and Automation. Vol. 4. IEEE, 1998.  Problem:">
-<meta property="og:locale" content="English">
-<meta property="og:updated_time" content="2020-12-09T23:52:06.445Z">
-<meta name="twitter:card" content="summary">
-<meta name="twitter:title" content="Optimization of robot hand power grasp">
-<meta name="twitter:description" content="Yu, Yong, Kenichi Takeuchi, and Tsuneo Yoshikawa. “Optimization of robot hand power grasps.” Proceedings. 1998 IEEE International Conference on Robotics and Automation. Vol. 4. IEEE, 1998.  Problem:">
-    
-    
-        
-          
-              <link rel="shortcut icon" href="/images/favicon.ico">
-          
-        
-        
-          
-            <link rel="icon" type="image/png" href="/images/favicon-192x192.png" sizes="192x192">
-          
-        
-        
-          
-            <link rel="apple-touch-icon" sizes="180x180" href="/images/apple-touch-icon.png">
-          
-        
-    
-    <!-- title -->
-    <title>Optimization of robot hand power grasp</title>
-    <!-- styles -->
-    <link rel="stylesheet" href="/css/style.css">
-    <!-- persian styles -->
-    
-      <link rel="stylesheet" href="/css/rtl.css">
-    
-    <!-- rss --><!-- hexo-inject:begin --><!-- hexo-inject:end -->
-    
-    
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, follow">
+  <title>Optimization of robot hand power grasp</title>
+  <link rel="icon" href="../assets/favicon.ico">
+  <link rel="stylesheet" href="../assets/style.css">
+  <link rel="stylesheet" href="../assets/katex.css">
 </head>
 
-<body class="max-width mx-auto px3 ltr">    
-    <!-- hexo-inject:begin --><!-- hexo-inject:end --><div class="content index py4">
-        
-          <header id="header">
-  <a href="/">
-  
-    
-      <div id="logo" style="background-image: url(/images/logo.png);"></div>
-    
-  
-    <div id="title">
-      <h1>Yuechuan&#39;s Blog</h1>
-    </div>
-  </a>
-  <div id="nav">
-    <ul>
-      <li class="icon">
-        <a href="#"><i class="fas fa-bars fa-2x"></i></a>
-      </li>
-       
-        <li><a href="/">Home</a></li>
-       
-        <li><a href="/about/">About</a></li>
-       
-        <li><a href="/archives/">Writing</a></li>
-       
-        <li><a href="/categories/">Category</a></li>
-       
-        <li><a href="/links/">Links</a></li>
-       
-        <li><a href="/notes/">Notes</a></li>
-       
-        <li><a href="/reading/">Reading</a></li>
-      
-    </ul>
-  </div>
-</header>
-
-        
-        <article class="post" itemscope="" itemtype="http://schema.org/BlogPosting">
-  
-
-  <div class="content" itemprop="articleBody">
-      
-          <blockquote>
-<p>Yu, Yong, Kenichi Takeuchi, and Tsuneo Yoshikawa. <em>“Optimization of robot hand power grasps.”</em> Proceedings. 1998 IEEE International Conference on Robotics and Automation. Vol. 4. IEEE, 1998.</p>
+<body class="max-width mx-auto px3">
+  <div class="content index py4">
+    <article class="post">
+      <div class="content"><details open class="spoiler" id="yu1998">
+<summary class="spoiler-title"><b><span class="read">♥ </span>Optimization of robot hand power grasp</b> [<i>Yu, Takeuchi, Yoshikawa</i>, 1998]</summary>
+<div class="spoiler-content"><blockquote>
+<p>Yu, Yong, Kenichi Takeuchi, and Tsuneo Yoshikawa. <em>&quot;Optimization of robot hand power grasps.&quot;</em> Proceedings. 1998 IEEE International Conference on Robotics and Automation. Vol. 4. IEEE, 1998.</p>
 </blockquote>
 <p>Problem:</p>
 <ul>
@@ -104,222 +27,32 @@
 <ul>
 <li>The object is a convex polyhedron</li>
 <li>Point contact with friction</li>
-<li>The palm is in contact with the object’s apex</li>
+<li>The palm is in contact with the object&#39;s apex</li>
 <li>At most one contact on each link</li>
 </ul>
-<h4 id="Equalibrium-condition"><a href="#Equalibrium-condition" class="headerlink" title="Equalibrium condition:"></a>Equalibrium condition:</h4><p>For $M$ contact points, let $G \in \mathbb{R}^{3M\times 6}$ be the grasp matrix and $\fb \in \mathbb{R}^{3M}$ be the contact forces. $\wb \in \mathbb{R}^6$ is the external force and torque to the object. $J$ is the Jacobian evaluated at all the contact points.</p>
-<script type="math/tex; mode=display">
-\begin{align}
-    G^\top \fb &= -\wb, \\
-    J^\top \fb &= \taub.
-\end{align}</script><p>Solving the above equation and we have</p>
-<script type="math/tex; mode=display">
-\fb = (J^\dagger)^\top \taub + (I_{3M} - JJ^\dagger) \kb</script><p>where $\kb \in \mathbb{R}^6$ is an arbitrary vector.</p>
-<p>For a given joint torque $\taub = \taub_0$, the set of the possible generated contact force is</p>
-<script type="math/tex; mode=display">
-\mathcal{F}_J = \{\fb \mid \fb = (J^\dagger)^\top \taub_0 + (I_{3M} -JJ^\dagger) \kb\}.</script><p>Under the friction cone constraints, the set of contact force vector $\fb$ is</p>
-<script type="math/tex; mode=display">
-\mathcal{F}_W = \{\fb \mid N^\top \fb \geq \mub \bar{\fb} \}</script><p>where the set $\mathcal{F}_W$ can be proved to be a convex cone.</p>
-<p>Thus the gerneatable contact force must be in the space</p>
-<script type="math/tex; mode=display">
-\mathcal{F}_J \cap \mathcal{F}_W</script><link rel="stylesheet" href="/css/spoiler.css" type="text/css"><script src="/js/spoiler.js" type="text/javascript" async></script>
-        
+<h4 id="Equalibrium-condition">Equalibrium condition:</h4>
+<p>For <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>M</mi></mrow><annotation encoding="application/x-tex">M</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.109em;">M</span></span></span></span> contact points, let <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>G</mi><mo>∈</mo><msup><mi mathvariant="double-struck">R</mi><mrow><mn>3</mn><mi>M</mi><mo>×</mo><mn>6</mn></mrow></msup></mrow><annotation encoding="application/x-tex">G \in \mathbb{R}^{3M\times 6}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.7224em;vertical-align:-0.0391em;"></span><span class="mord mathnormal">G</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">∈</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.8413em;"></span><span class="mord"><span class="mord mathbb">R</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8413em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">3</span><span class="mord mathnormal mtight" style="margin-right:0.109em;">M</span><span class="mbin mtight">×</span><span class="mord mtight">6</span></span></span></span></span></span></span></span></span></span></span></span> be the grasp matrix and <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="bold-italic">f</mi><mo>∈</mo><msup><mi mathvariant="double-struck">R</mi><mrow><mn>3</mn><mi>M</mi></mrow></msup></mrow><annotation encoding="application/x-tex">\fb \in \mathbb{R}^{3M}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8889em;vertical-align:-0.1944em;"></span><span class="mord"><span class="mord"><span class="mord boldsymbol" style="margin-right:0.1104em;">f</span></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">∈</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.8413em;"></span><span class="mord"><span class="mord mathbb">R</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8413em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">3</span><span class="mord mathnormal mtight" style="margin-right:0.109em;">M</span></span></span></span></span></span></span></span></span></span></span></span> be the contact forces. <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="bold-italic">w</mi><mo>∈</mo><msup><mi mathvariant="double-struck">R</mi><mn>6</mn></msup></mrow><annotation encoding="application/x-tex">\wb \in \mathbb{R}^6</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.5782em;vertical-align:-0.0391em;"></span><span class="mord"><span class="mord"><span class="mord boldsymbol" style="margin-right:0.0278em;">w</span></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">∈</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.8141em;"></span><span class="mord"><span class="mord mathbb">R</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8141em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight">6</span></span></span></span></span></span></span></span></span></span></span> is the external force and torque to the object. <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>J</mi></mrow><annotation encoding="application/x-tex">J</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.0962em;">J</span></span></span></span> is the Jacobian evaluated at all the contact points.
+<span class="katex-display"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mtable rowspacing="0.25em" columnalign="right left" columnspacing="0em"><mtr><mtd class ="mtr-glue"></mtd><mtd><mstyle scriptlevel="0" displaystyle="true"><mrow><msup><mi>G</mi><mi mathvariant="normal">⊤</mi></msup><mi mathvariant="bold-italic">f</mi></mrow></mstyle></mtd><mtd><mstyle scriptlevel="0" displaystyle="true"><mrow><mrow></mrow><mo>=</mo><mo>−</mo><mi mathvariant="bold-italic">w</mi><mo separator="true">,</mo></mrow></mstyle></mtd><mtd class ="mtr-glue"></mtd><mtd class ="mml-eqn-num"></mtd></mtr><mtr><mtd class ="mtr-glue"></mtd><mtd><mstyle scriptlevel="0" displaystyle="true"><mrow><msup><mi>J</mi><mi mathvariant="normal">⊤</mi></msup><mi mathvariant="bold-italic">f</mi></mrow></mstyle></mtd><mtd><mstyle scriptlevel="0" displaystyle="true"><mrow><mrow></mrow><mo>=</mo><mi mathvariant="bold-italic">τ</mi><mi mathvariant="normal">.</mi></mrow></mstyle></mtd><mtd class ="mtr-glue"></mtd><mtd class ="mml-eqn-num"></mtd></mtr></mtable><annotation encoding="application/x-tex">\begin{align}
+	G^\top \fb &amp;= -\wb, \\
+	J^\top \fb &amp;= \taub.
+\end{align}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:2.8182em;vertical-align:-1.1591em;"></span><span class="mtable"><span class="col-align-r"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:1.6591em;"><span style="top:-3.76em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord"><span class="mord mathnormal">G</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8991em;"><span style="top:-3.113em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight">⊤</span></span></span></span></span></span></span></span><span class="mord"><span class="mord"><span class="mord boldsymbol" style="margin-right:0.1104em;">f</span></span></span></span></span><span style="top:-2.2009em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord"><span class="mord mathnormal" style="margin-right:0.0962em;">J</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8991em;"><span style="top:-3.113em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight">⊤</span></span></span></span></span></span></span></span><span class="mord"><span class="mord"><span class="mord boldsymbol" style="margin-right:0.1104em;">f</span></span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:1.1591em;"><span></span></span></span></span></span><span class="col-align-l"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:1.6591em;"><span style="top:-3.76em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord"></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mord">−</span><span class="mord"><span class="mord"><span class="mord boldsymbol" style="margin-right:0.0278em;">w</span></span></span><span class="mpunct">,</span></span></span><span style="top:-2.2009em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord"></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mord"><span class="mord"><span class="mord boldsymbol" style="margin-right:0.1347em;">τ</span></span></span><span class="mord">.</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:1.1591em;"><span></span></span></span></span></span></span></span><span class="tag"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:1.6591em;"><span style="top:-3.6591em;"><span class="pstrut" style="height:2.8991em;"></span><span class="eqn-num"></span></span><span style="top:-2.1em;"><span class="pstrut" style="height:2.8991em;"></span><span class="eqn-num"></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:1.1591em;"><span></span></span></span></span></span></span></span></span></p>
+<p>Solving the above equation and we have
+<span class="katex-display"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mi mathvariant="bold-italic">f</mi><mo>=</mo><mo stretchy="false">(</mo><msup><mi>J</mi><mo>†</mo></msup><msup><mo stretchy="false">)</mo><mi mathvariant="normal">⊤</mi></msup><mi mathvariant="bold-italic">τ</mi><mo>+</mo><mo stretchy="false">(</mo><msub><mi>I</mi><mrow><mn>3</mn><mi>M</mi></mrow></msub><mo>−</mo><mi>J</mi><msup><mi>J</mi><mo>†</mo></msup><mo stretchy="false">)</mo><mi mathvariant="bold-italic">k</mi></mrow><annotation encoding="application/x-tex">\fb = (J^\dagger)^\top \taub + (I_{3M} - JJ^\dagger) \kb</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8889em;vertical-align:-0.1944em;"></span><span class="mord"><span class="mord"><span class="mord boldsymbol" style="margin-right:0.1104em;">f</span></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:1.1491em;vertical-align:-0.25em;"></span><span class="mopen">(</span><span class="mord"><span class="mord mathnormal" style="margin-right:0.0962em;">J</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8991em;"><span style="top:-3.113em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mbin mtight">†</span></span></span></span></span></span></span></span><span class="mclose"><span class="mclose">)</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8991em;"><span style="top:-3.113em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight">⊤</span></span></span></span></span></span></span></span><span class="mord"><span class="mord"><span class="mord boldsymbol" style="margin-right:0.1347em;">τ</span></span></span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mopen">(</span><span class="mord"><span class="mord mathnormal" style="margin-right:0.0785em;">I</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3283em;"><span style="top:-2.55em;margin-left:-0.0785em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">3</span><span class="mord mathnormal mtight" style="margin-right:0.109em;">M</span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">−</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:1.1491em;vertical-align:-0.25em;"></span><span class="mord mathnormal" style="margin-right:0.0962em;">J</span><span class="mord"><span class="mord mathnormal" style="margin-right:0.0962em;">J</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8991em;"><span style="top:-3.113em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mbin mtight">†</span></span></span></span></span></span></span></span><span class="mclose">)</span><span class="mord"><span class="mord"><span class="mord boldsymbol" style="margin-right:0.0185em;">k</span></span></span></span></span></span></span>
+where <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="bold-italic">k</mi><mo>∈</mo><msup><mi mathvariant="double-struck">R</mi><mn>6</mn></msup></mrow><annotation encoding="application/x-tex">\kb \in \mathbb{R}^6</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.7335em;vertical-align:-0.0391em;"></span><span class="mord"><span class="mord"><span class="mord boldsymbol" style="margin-right:0.0185em;">k</span></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">∈</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.8141em;"></span><span class="mord"><span class="mord mathbb">R</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8141em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight">6</span></span></span></span></span></span></span></span></span></span></span> is an arbitrary vector.</p>
+<p>For a given joint torque <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="bold-italic">τ</mi><mo>=</mo><msub><mi mathvariant="bold-italic">τ</mi><mn>0</mn></msub></mrow><annotation encoding="application/x-tex">\taub = \taub_0</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.4444em;"></span><span class="mord"><span class="mord"><span class="mord boldsymbol" style="margin-right:0.1347em;">τ</span></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.5944em;vertical-align:-0.15em;"></span><span class="mord"><span class="mord"><span class="mord"><span class="mord boldsymbol" style="margin-right:0.1347em;">τ</span></span></span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3011em;"><span style="top:-2.55em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight">0</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span></span></span></span>, the set of the possible generated contact force is
+<span class="katex-display"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi mathvariant="script">F</mi><mi>J</mi></msub><mo>=</mo><mo stretchy="false">{</mo><mi mathvariant="bold-italic">f</mi><mo>∣</mo><mi mathvariant="bold-italic">f</mi><mo>=</mo><mo stretchy="false">(</mo><msup><mi>J</mi><mo>†</mo></msup><msup><mo stretchy="false">)</mo><mi mathvariant="normal">⊤</mi></msup><msub><mi mathvariant="bold-italic">τ</mi><mn>0</mn></msub><mo>+</mo><mo stretchy="false">(</mo><msub><mi>I</mi><mrow><mn>3</mn><mi>M</mi></mrow></msub><mo>−</mo><mi>J</mi><msup><mi>J</mi><mo>†</mo></msup><mo stretchy="false">)</mo><mi mathvariant="bold-italic">k</mi><mo stretchy="false">}</mo><mi mathvariant="normal">.</mi></mrow><annotation encoding="application/x-tex">\mathcal{F}_J = \{\fb \mid \fb = (J^\dagger)^\top \taub_0 + (I_{3M} -JJ^\dagger) \kb\}.</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8333em;vertical-align:-0.15em;"></span><span class="mord"><span class="mord mathcal" style="margin-right:0.0993em;">F</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3283em;"><span style="top:-2.55em;margin-left:-0.0993em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight" style="margin-right:0.0962em;">J</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mopen">{</span><span class="mord"><span class="mord"><span class="mord boldsymbol" style="margin-right:0.1104em;">f</span></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">∣</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.8889em;vertical-align:-0.1944em;"></span><span class="mord"><span class="mord"><span class="mord boldsymbol" style="margin-right:0.1104em;">f</span></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:1.1491em;vertical-align:-0.25em;"></span><span class="mopen">(</span><span class="mord"><span class="mord mathnormal" style="margin-right:0.0962em;">J</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8991em;"><span style="top:-3.113em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mbin mtight">†</span></span></span></span></span></span></span></span><span class="mclose"><span class="mclose">)</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8991em;"><span style="top:-3.113em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight">⊤</span></span></span></span></span></span></span></span><span class="mord"><span class="mord"><span class="mord"><span class="mord boldsymbol" style="margin-right:0.1347em;">τ</span></span></span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3011em;"><span style="top:-2.55em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight">0</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mopen">(</span><span class="mord"><span class="mord mathnormal" style="margin-right:0.0785em;">I</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3283em;"><span style="top:-2.55em;margin-left:-0.0785em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">3</span><span class="mord mathnormal mtight" style="margin-right:0.109em;">M</span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">−</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:1.1491em;vertical-align:-0.25em;"></span><span class="mord mathnormal" style="margin-right:0.0962em;">J</span><span class="mord"><span class="mord mathnormal" style="margin-right:0.0962em;">J</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8991em;"><span style="top:-3.113em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mbin mtight">†</span></span></span></span></span></span></span></span><span class="mclose">)</span><span class="mord"><span class="mord"><span class="mord boldsymbol" style="margin-right:0.0185em;">k</span></span></span><span class="mclose">}</span><span class="mord">.</span></span></span></span></span></p>
+<p>Under the friction cone constraints, the set of contact force vector <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="bold-italic">f</mi></mrow><annotation encoding="application/x-tex">\fb</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8889em;vertical-align:-0.1944em;"></span><span class="mord"><span class="mord"><span class="mord boldsymbol" style="margin-right:0.1104em;">f</span></span></span></span></span></span> is
+<span class="katex-display"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi mathvariant="script">F</mi><mi>W</mi></msub><mo>=</mo><mo stretchy="false">{</mo><mi mathvariant="bold-italic">f</mi><mo>∣</mo><msup><mi>N</mi><mi mathvariant="normal">⊤</mi></msup><mi mathvariant="bold-italic">f</mi><mo>≥</mo><mi mathvariant="bold-italic">μ</mi><mover accent="true"><mi mathvariant="bold-italic">f</mi><mo>ˉ</mo></mover><mo stretchy="false">}</mo></mrow><annotation encoding="application/x-tex">\mathcal{F}_W = \{\fb \mid N^\top \fb \geq \mub \bar{\fb} \}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8333em;vertical-align:-0.15em;"></span><span class="mord"><span class="mord mathcal" style="margin-right:0.0993em;">F</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3283em;"><span style="top:-2.55em;margin-left:-0.0993em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight" style="margin-right:0.1389em;">W</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mopen">{</span><span class="mord"><span class="mord"><span class="mord boldsymbol" style="margin-right:0.1104em;">f</span></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">∣</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:1.0935em;vertical-align:-0.1944em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.109em;">N</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8991em;"><span style="top:-3.113em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight">⊤</span></span></span></span></span></span></span></span><span class="mord"><span class="mord"><span class="mord boldsymbol" style="margin-right:0.1104em;">f</span></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">≥</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:1.0812em;vertical-align:-0.25em;"></span><span class="mord"><span class="mord"><span class="mord boldsymbol">μ</span></span></span><span class="mord accent"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.8312em;"><span style="top:-3em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord"><span class="mord boldsymbol" style="margin-right:0.1104em;">f</span></span></span></span><span style="top:-3.2634em;"><span class="pstrut" style="height:3em;"></span><span class="accent-body" style="left:-0.25em;"><span class="mord">ˉ</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.1944em;"><span></span></span></span></span></span><span class="mclose">}</span></span></span></span></span>
+where the set <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi mathvariant="script">F</mi><mi>W</mi></msub></mrow><annotation encoding="application/x-tex">\mathcal{F}_W</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8333em;vertical-align:-0.15em;"></span><span class="mord"><span class="mord mathcal" style="margin-right:0.0993em;">F</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3283em;"><span style="top:-2.55em;margin-left:-0.0993em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight" style="margin-right:0.1389em;">W</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span></span></span></span> can be proved to be a convex cone.</p>
+<p>Thus the gerneatable contact force must be in the space
+<span class="katex-display"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi mathvariant="script">F</mi><mi>J</mi></msub><mo>∩</mo><msub><mi mathvariant="script">F</mi><mi>W</mi></msub></mrow><annotation encoding="application/x-tex">\mathcal{F}_J \cap \mathcal{F}_W</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8333em;vertical-align:-0.15em;"></span><span class="mord"><span class="mord mathcal" style="margin-right:0.0993em;">F</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3283em;"><span style="top:-2.55em;margin-left:-0.0993em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight" style="margin-right:0.0962em;">J</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">∩</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.8333em;vertical-align:-0.15em;"></span><span class="mord"><span class="mord mathcal" style="margin-right:0.0993em;">F</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3283em;"><span style="top:-2.55em;margin-left:-0.0993em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight" style="margin-right:0.1389em;">W</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span></span></span></span></span></p>
+</div>
+</details></div>
+    </article>
+    <footer id="footer">
+      <div class="footer-right"><a href="../index.html">Notes</a></div>
+    </footer>
   </div>
-</article>
-
-        
-        <footer id="footer">
-  <div class="footer-left">
-    Copyright &copy; 2021 Yuechuan Xue
-  </div>
-  <div class="footer-right">
-    <nav>
-      <ul>
-         
-          <li><a href="/">Home</a></li>
-         
-          <li><a href="/about/">About</a></li>
-         
-          <li><a href="/archives/">Writing</a></li>
-         
-          <li><a href="/categories/">Category</a></li>
-         
-          <li><a href="/links/">Links</a></li>
-         
-          <li><a href="/notes/">Notes</a></li>
-         
-          <li><a href="/reading/">Reading</a></li>
-        
-      </ul>
-    </nav>
-  </div>
-</footer>
-
-    </div>
- <script type="text/x-mathjax-config">
-    MathJax.Hub.Config({
-        tex2jax: {
-            inlineMath: [ ["$","$"], ["\\(","\\)"] ],
-            skipTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code'],
-            processEscapes: true
-        },
-        TeX: {
-            Macros: {
-                ab: "\\boldsymbol{a}",
-                bb: "\\boldsymbol{b}",
-                cb: "\\boldsymbol{c}",
-                db: "\\boldsymbol{d}",
-                eb: "\\boldsymbol{e}",
-                fb: "\\boldsymbol{f}",
-                gb: "\\boldsymbol{g}",
-                hb: "\\boldsymbol{h}",
-                ib: "\\boldsymbol{i}",
-                jb: "\\boldsymbol{j}",
-                kb: "\\boldsymbol{k}",
-                lb: "\\boldsymbol{l}",
-                mb: "\\boldsymbol{m}",
-                nb: "\\boldsymbol{n}",
-                ob: "\\boldsymbol{o}",
-                pb: "\\boldsymbol{p}",
-                qb: "\\boldsymbol{q}",
-                rb: "\\boldsymbol{r}",
-                sb: "\\boldsymbol{s}",
-                tb: "\\boldsymbol{t}",
-                ub: "\\boldsymbol{u}",
-                vb: "\\boldsymbol{v}",
-                wb: "\\boldsymbol{w}",
-                xb: "\\boldsymbol{x}",
-                yb: "\\boldsymbol{y}",
-                zb: "\\boldsymbol{z}",
-                abdot: "\\dot{\\boldsymbol{a}}",
-                bbdot: "\\dot{\\boldsymbol{b}}",
-                cbdot: "\\dot{\\boldsymbol{c}}",
-                dbdot: "\\dot{\\boldsymbol{d}}",
-                ebdot: "\\dot{\\boldsymbol{e}}",
-                fbdot: "\\dot{\\boldsymbol{f}}",
-                gbdot: "\\dot{\\boldsymbol{g}}",
-                hbdot: "\\dot{\\boldsymbol{h}}",
-                ibdot: "\\dot{\\boldsymbol{i}}",
-                jbdot: "\\dot{\\boldsymbol{j}}",
-                kbdot: "\\dot{\\boldsymbol{k}}",
-                lbdot: "\\dot{\\boldsymbol{l}}",
-                mbdot: "\\dot{\\boldsymbol{m}}",
-                nbdot: "\\dot{\\boldsymbol{n}}",
-                obdot: "\\dot{\\boldsymbol{o}}",
-                pbdot: "\\dot{\\boldsymbol{p}}",
-                qbdot: "\\dot{\\boldsymbol{q}}",
-                rbdot: "\\dot{\\boldsymbol{r}}",
-                sbdot: "\\dot{\\boldsymbol{s}}",
-                tbdot: "\\dot{\\boldsymbol{t}}",
-                ubdot: "\\dot{\\boldsymbol{u}}",
-                vbdot: "\\dot{\\boldsymbol{v}}",
-                wbdot: "\\dot{\\boldsymbol{w}}",
-                xbdot: "\\dot{\\boldsymbol{x}}",
-                ybdot: "\\dot{\\boldsymbol{y}}",
-                zbdot: "\\dot{\\boldsymbol{z}}",
-                abbar: "\\bar{\\boldsymbol{a}}",
-                bbbar: "\\bar{\\boldsymbol{b}}",
-                cbbar: "\\bar{\\boldsymbol{c}}",
-                dbbar: "\\bar{\\boldsymbol{d}}",
-                ebbar: "\\bar{\\boldsymbol{e}}",
-                fbbar: "\\bar{\\boldsymbol{f}}",
-                gbbar: "\\bar{\\boldsymbol{g}}",
-                hbbar: "\\bar{\\boldsymbol{h}}",
-                ibbar: "\\bar{\\boldsymbol{i}}",
-                jbbar: "\\bar{\\boldsymbol{j}}",
-                kbbar: "\\bar{\\boldsymbol{k}}",
-                lbbar: "\\bar{\\boldsymbol{l}}",
-                mbbar: "\\bar{\\boldsymbol{m}}",
-                nbbar: "\\bar{\\boldsymbol{n}}",
-                obbar: "\\bar{\\boldsymbol{o}}",
-                pbbar: "\\bar{\\boldsymbol{p}}",
-                qbbar: "\\bar{\\boldsymbol{q}}",
-                rbbar: "\\bar{\\boldsymbol{r}}",
-                sbbar: "\\bar{\\boldsymbol{s}}",
-                tbbar: "\\bar{\\boldsymbol{t}}",
-                ubbar: "\\bar{\\boldsymbol{u}}",
-                vbbar: "\\bar{\\boldsymbol{v}}",
-                wbbar: "\\bar{\\boldsymbol{w}}",
-                xbbar: "\\bar{\\boldsymbol{x}}",
-                ybbar: "\\bar{\\boldsymbol{y}}",
-                zbbar: "\\bar{\\boldsymbol{z}}",
-                abhat: "\\hat{\\boldsymbol{a}}",
-                bbhat: "\\hat{\\boldsymbol{b}}",
-                cbhat: "\\hat{\\boldsymbol{c}}",
-                dbhat: "\\hat{\\boldsymbol{d}}",
-                ebhat: "\\hat{\\boldsymbol{e}}",
-                fbhat: "\\hat{\\boldsymbol{f}}",
-                gbhat: "\\hat{\\boldsymbol{g}}",
-                hbhat: "\\hat{\\boldsymbol{h}}",
-                ibhat: "\\hat{\\boldsymbol{i}}",
-                jbhat: "\\hat{\\boldsymbol{j}}",
-                kbhat: "\\hat{\\boldsymbol{k}}",
-                lbhat: "\\hat{\\boldsymbol{l}}",
-                mbhat: "\\hat{\\boldsymbol{m}}",
-                nbhat: "\\hat{\\boldsymbol{n}}",
-                obhat: "\\hat{\\boldsymbol{o}}",
-                pbhat: "\\hat{\\boldsymbol{p}}",
-                qbhat: "\\hat{\\boldsymbol{q}}",
-                rbhat: "\\hat{\\boldsymbol{r}}",
-                sbhat: "\\hat{\\boldsymbol{s}}",
-                tbhat: "\\hat{\\boldsymbol{t}}",
-                ubhat: "\\hat{\\boldsymbol{u}}",
-                vbhat: "\\hat{\\boldsymbol{v}}",
-                wbhat: "\\hat{\\boldsymbol{w}}",
-                xbhat: "\\hat{\\boldsymbol{x}}",
-                ybhat: "\\hat{\\boldsymbol{y}}",
-                zbhat: "\\hat{\\boldsymbol{z}}",
-                alphab: "\\boldsymbol{\\alpha}",
-                betab: "\\boldsymbol{\\beta}",
-                gammab: "\\boldsymbol{\\gamma}",
-                deltab: "\\boldsymbol{\\delta}",
-                epsilonb: "\\boldsymbol{\\epsilon}",
-                zetab: "\\boldsymbol{\\zeta}",
-                etab: "\\boldsymbol{\\eta}",
-                thetab: "\\boldsymbol{\\theta}",
-                iotab: "\\boldsymbol{\\iota}",
-                kappab: "\\boldsymbol{\\kappa}",
-                lambdab: "\\boldsymbol{\\lambda}",
-                mub: "\\boldsymbol{\\mu}",
-                nub: "\\boldsymbol{\\nu}",
-                xib: "\\boldsymbol{\\xi}",
-                omikronb: "\\boldsymbol{\\omikron}",
-                pib: "\\boldsymbol{\\pi}",
-                rhob: "\\boldsymbol{\\rho}",
-                sigmab: "\\boldsymbol{\\sigma}",
-                taub: "\\boldsymbol{\\tau}",
-                upsilionb: "\\boldsymbol{\\upsilion}",
-                phib: "\\boldsymbol{\\phi}",
-                hib: "\\boldsymbol{\\hi}",
-                psib: "\\boldsymbol{\\psi}",
-                omegab: "\\boldsymbol{\\omega}",
-                bold: ["{\\boldsymbol #1}",1]
-            }
-        }
-    });
-    MathJax.Hub.Queue(function() {
-        var all = MathJax.Hub.getAllJax();
-        for (var i = 0; i < all.length; ++i)
-            all[i].SourceElement().parentNode.className += ' has-jax';
-    });
-</script>
-<script src="https://cdn.mathjax.org/mathjax/latest/MathJax.js?config=TeX-AMS-MML_HTMLorMML"></script><!-- hexo-inject:begin --><!-- hexo-inject:end -->
 </body>
+
 </html>
-<!-- styles -->
-<link rel="stylesheet" href="/lib/font-awesome/css/all.min.css">
-<link rel="stylesheet" href="/lib/justified-gallery/css/justifiedGallery.min.css">
-
-<!-- jquery -->
-<script src="/lib/jquery/jquery.min.js"></script>
-<script src="/lib/justified-gallery/js/jquery.justifiedGallery.min.js"></script>
-<script src="/js/main.js"></script>
-<!-- search -->
-
-<!-- Google Analytics -->
-
-<!-- Baidu Analytics -->
-
-<!-- Disqus Comments -->
-
-

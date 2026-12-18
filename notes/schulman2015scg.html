@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, follow">
+  <title>Gradient Estimation Using Stochastic Computation Graphs</title>
+  <link rel="icon" href="../assets/favicon.ico">
+  <link rel="stylesheet" href="../assets/style.css">
+  <link rel="stylesheet" href="../assets/katex.css">
+</head>
+
+<body class="max-width mx-auto px3">
+  <div class="content index py4">
+    <article class="post">
+      <div class="content"><details open class="spoiler" id="schulman2015scg">
+<summary class="spoiler-title"><b>Gradient Estimation Using Stochastic Computation Graphs</b> [<i>Schulman, Heess, Weber, Abbeel</i>, 2015]</summary>
+<div class="spoiler-content"><blockquote>
+<p>John Schulman, Nicolas Heess, Theophane Weber, and Pieter Abbeel. &quot;<a target="_blank" rel="noopener noreferrer" href="https://arxiv.org/abs/1506.05254">Gradient Estimation Using Stochastic Computation Graphs</a>.&quot; <em>NIPS</em> 28 (2015).</p>
+</blockquote>
+<p>A stochastic computation graph combines differentiable operations and random sampling in one directed acyclic graph. A score term accounts for a parameter-dependent sampling distribution, while ordinary differentiation handles deterministic paths. Only costs downstream of a stochastic node enter that node’s score weight.</p>
+<p>The <a href="../papers/reinforcement-learning/policy-optimization/stochastic-computation-graphs/index.html">topic notes</a> contain both expectation-gradient identities, the product-rule derivation when the distribution and cost depend on parameters, and the worked graph with its surrogate loss. Sampled stochastic nodes and score weights are held fixed in the score contribution, preventing unintended gradient paths.</p>
+</div>
+</details></div>
+    </article>
+    <footer id="footer">
+      <div class="footer-right"><a href="../index.html">Notes</a></div>
+    </footer>
+  </div>
+</body>
+
+</html>

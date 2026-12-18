@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, follow">
+  <title>Policy Optimization</title>
+  <link rel="icon" href="../../../assets/favicon.ico">
+  <link rel="stylesheet" href="../../../assets/style.css">
+  <link rel="stylesheet" href="../../../assets/katex.css">
+</head>
+
+<body class="max-width mx-auto px3">
+  <div class="content index py4">
+    <article class="post">
+      <div class="content"><p><a href="../index.html">../</a></p><h1 id="Policy-Optimization">Policy Optimization</h1>
+<p>Policy optimization adjusts the parameters of an action-selection rule to improve expected return. Updates can be obtained in several ways: search over policy parameters, differentiate sampled action probabilities, or differentiate a critic or model through the action.</p>
+<h2 id="Topics">Topics</h2>
+<table>
+<thead>
+<tr>
+<th>Topic</th>
+<th>Main question</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><a href="../../../papers/reinforcement-learning/policy-optimization/derivative-free/index.html">Derivative-free methods</a></td>
+<td>How far can population search and paired finite differences go?</td>
+</tr>
+<tr>
+<td><a href="../../../papers/reinforcement-learning/policy-optimization/policy-gradients/index.html">Policy gradients</a></td>
+<td>How can a sampled trajectory estimate a gradient without differentiating the environment?</td>
+</tr>
+<tr>
+<td><a href="../../../papers/reinforcement-learning/policy-optimization/trust-regions/index.html">Trust regions</a></td>
+<td>How large a policy update should be taken from one batch?</td>
+</tr>
+<tr>
+<td><a href="../../../papers/reinforcement-learning/policy-optimization/advantage-estimation/index.html">Advantage estimation</a></td>
+<td>How do baselines, bootstrapping, and GAE change variance and bias?</td>
+</tr>
+<tr>
+<td><a href="../../../papers/reinforcement-learning/policy-optimization/actor-critic/index.html">Actor–critic and pathwise gradients</a></td>
+<td>How can a critic guide continuous-action updates and support replay?</td>
+</tr>
+<tr>
+<td><a href="../../../papers/reinforcement-learning/policy-optimization/stochastic-computation-graphs/index.html">Stochastic computation graphs</a></td>
+<td>How do score-function and pathwise estimators fit into one framework?</td>
+</tr>
+</tbody></table>
+<h2 id="Comparison-of-the-six-algorithms">Comparison of the six algorithms</h2>
+<table>
+<thead>
+<tr>
+<th>Algorithm</th>
+<th>Data use</th>
+<th>Policy</th>
+<th>Main update mechanism</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><a href="../../../notes/williams1992.html">VPG</a></td>
+<td>Fresh rollout batch</td>
+<td>Stochastic</td>
+<td>Advantage-weighted log-policy gradient</td>
+</tr>
+<tr>
+<td><a href="../../../notes/schulman2015trpo.html">TRPO</a></td>
+<td>Fresh rollout batch</td>
+<td>Stochastic</td>
+<td>Natural-gradient direction with a KL line search</td>
+</tr>
+<tr>
+<td><a href="../../../notes/schulman2017ppo.html">PPO-Clip</a></td>
+<td>Several passes over a fresh batch</td>
+<td>Stochastic</td>
+<td>Clipped action-ratio surrogate; monitor KL</td>
+</tr>
+<tr>
+<td><a href="../../../notes/lillicrap2015.html">DDPG</a></td>
+<td>Replay</td>
+<td>Deterministic</td>
+<td>Actor maximizes one critic; slow targets</td>
+</tr>
+<tr>
+<td><a href="../../../notes/fujimoto2018.html">TD3</a></td>
+<td>Replay</td>
+<td>Deterministic</td>
+<td>Two target critics, target smoothing, delayed actor</td>
+</tr>
+<tr>
+<td><a href="../../../notes/haarnoja2018.html">SAC</a></td>
+<td>Replay</td>
+<td>Stochastic</td>
+<td>Entropy-regularized actor and two soft critics</td>
+</tr>
+</tbody></table>
+<p>VPG, TRPO, and PPO can use either categorical or continuous distributions.
+DDPG and TD3 require continuous actions; the SAC equations in these notes also use
+continuous actions. Exploration, model use, policy stochasticity, and data
+reuse should be checked separately when classifying an algorithm.</p>
+<h2 id="Reading-and-implementing-the-update-loops">Reading and implementing the update loops</h2>
+<p>Read an implementation in the order that data move through it: environment
+interaction, buffer storage, target computation, losses, optimizer steps,
+and logging. The network definitions explain the parameterization; the
+update loop explains which algorithm is actually being run.</p>
+<table>
+<thead>
+<tr>
+<th>Question</th>
+<th>VPG / TRPO / PPO</th>
+<th>DDPG / TD3 / SAC</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>What is stored?</td>
+<td>Rollout observations, actions, rewards, values; old log probabilities for ratio objectives</td>
+<td>Transitions <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false">(</mo><mi>s</mi><mo separator="true">,</mo><mi>a</mi><mo separator="true">,</mo><mi>r</mi><mo separator="true">,</mo><msup><mi>s</mi><mo mathvariant="normal" lspace="0em" rspace="0em">′</mo></msup><mo separator="true">,</mo><mi>d</mi><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">(s,a,r,s&#x27;,d)</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1.0019em;vertical-align:-0.25em;"></span><span class="mopen">(</span><span class="mord mathnormal">s</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord mathnormal">a</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord mathnormal" style="margin-right:0.0278em;">r</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord"><span class="mord mathnormal">s</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.7519em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">′</span></span></span></span></span></span></span></span></span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord mathnormal">d</span><span class="mclose">)</span></span></span></span> in replay</td>
+</tr>
+<tr>
+<td>Where do targets come from?</td>
+<td>Returns and advantage estimates from the collected paths</td>
+<td>Bootstrapped critic targets at replayed next states</td>
+</tr>
+<tr>
+<td>Which action enters the actor loss?</td>
+<td>The recorded action, with a fixed advantage</td>
+<td>A current actor action at a replayed state</td>
+</tr>
+<tr>
+<td>What limits reuse?</td>
+<td>The policy changes away from the collection distribution</td>
+<td>Critic accuracy and coverage of replayed experience</td>
+</tr>
+</tbody></table>
+<p>Three implementation distinctions are especially useful when checking
+an actor–critic program:</p>
+<ol>
+<li><p>A detached target prevents gradients into the computation that
+constructed that target. It does not mean the online critic is frozen
+during its regression step.</p>
+</li>
+<li><p>Freezing critic parameters during a pathwise actor update still
+allows gradients through the critic&#39;s action input. Detaching its output
+would remove that path.</p>
+</li>
+<li><p>One joint log probability is needed per sampled action vector.
+For a diagonal Gaussian, sum component log densities before multiplying
+by one scalar advantage or forming one importance ratio.</p>
+</li>
+</ol>
+<p>Separate environment steps from gradient steps when reporting data
+efficiency. Compare evaluation returns over multiple seeds, and state
+whether evaluation uses sampled actions or a deterministic action rule.
+A decrease in an actor surrogate loss alone is not evidence that the
+environment return improved.</p>
+<ul class="folder-tree"><li><a href="actor-critic/index.html">actor-critic/</a></li>
+<li><a href="advantage-estimation/index.html">advantage-estimation/</a></li>
+<li><a href="derivative-free/index.html">derivative-free/</a></li>
+<li><a href="policy-gradients/index.html">policy-gradients/</a></li>
+<li><a href="stochastic-computation-graphs/index.html">stochastic-computation-graphs/</a></li>
+<li><a href="trust-regions/index.html">trust-regions/</a></li></ul></div>
+    </article>
+    <footer id="footer">
+      <div class="footer-right"><a href="../../../index.html">Notes</a></div>
+    </footer>
+  </div>
+</body>
+
+</html>
