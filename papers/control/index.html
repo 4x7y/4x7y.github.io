@@ -54,6 +54,82 @@
 </blockquote>
 </div>
 </details>
+<details class="spoiler" id="learning-for-control-cdc-26">
+<summary class="spoiler-title"><b><span class="read">♥ </span>Learning for Control</b> [<i>Peter Seiler</i>, 2026]</summary>
+<div class="spoiler-content"><p>The central question of the talk is <strong>where learning should enter a feedback control system, how much authority it should have, and how we can establish confidence in the resulting system</strong>.</p>
+<p>Seiler organized the discussion around three questions.</p>
+<table>
+<thead>
+<tr>
+<th>Research question</th>
+<th>Design principle</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>How can we learn efficiently from limited data?</td>
+<td>Exploit physical structure and prior knowledge. Learn the uncertain components.</td>
+</tr>
+<tr>
+<td>How can we ensure safety and robustness?</td>
+<td>Define requirements, incorporate safety mechanisms and establish complementary verification evidence.</td>
+</tr>
+<tr>
+<td>How should learning integrate with control?</td>
+<td>Assign responsibilities according to function, time scale, computational requirements and safety consequences.</td>
+</tr>
+</tbody></table>
+<h2 id="1-Learning-efficiently-from-limited-data">1. Learning efficiently from limited data</h2>
+<h3 id="Exploit-structure-and-prior-knowledge">Exploit structure and prior knowledge</h3>
+<p>Seiler used aircraft dynamics as an example. Rigid-body dynamics are well understood, while aerodynamic forces considerably more difficult to model.</p>
+<p>An illustrative mathematical representation of this principle is
+<span class="katex-display"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mover accent="true"><mi>x</mi><mo>˙</mo></mover><mo>=</mo><msub><mi>f</mi><mtext>physics</mtext></msub><mo stretchy="false">(</mo><mi>x</mi><mo separator="true">,</mo><mi>u</mi><mo stretchy="false">)</mo><mo>+</mo><msub><mi>f</mi><mi>θ</mi></msub><mo stretchy="false">(</mo><mi>x</mi><mo separator="true">,</mo><mi>u</mi><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">\dot{x}=f_{\text{physics}}(x,u)+f_\theta(x,u)</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6679em;"></span><span class="mord accent"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.6679em;"><span style="top:-3em;"><span class="pstrut" style="height:3em;"></span><span class="mord mathnormal">x</span></span><span style="top:-3em;"><span class="pstrut" style="height:3em;"></span><span class="accent-body" style="left:-0.1111em;"><span class="mord">˙</span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:1.0361em;vertical-align:-0.2861em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.1076em;">f</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3361em;"><span style="top:-2.55em;margin-left:-0.1076em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord text mtight"><span class="mord mtight">physics</span></span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.2861em;"><span></span></span></span></span></span></span><span class="mopen">(</span><span class="mord mathnormal">x</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord mathnormal">u</span><span class="mclose">)</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.1076em;">f</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3361em;"><span style="top:-2.55em;margin-left:-0.1076em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight" style="margin-right:0.0278em;">θ</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mopen">(</span><span class="mord mathnormal">x</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord mathnormal">u</span><span class="mclose">)</span></span></span></span></span>
+where <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>f</mi><mi>θ</mi></msub></mrow><annotation encoding="application/x-tex">f_\theta</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8889em;vertical-align:-0.1944em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.1076em;">f</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3361em;"><span style="top:-2.55em;margin-left:-0.1076em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight" style="margin-right:0.0278em;">θ</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span></span></span></span> captures uncertain or unmodeled dynamics.</p>
+<h3 id="Recognize-the-limits-of-learnability">Recognize the limits of learnability</h3>
+<p>Seiler used hard disk drive actuator modeling as an example</p>
+<ul>
+<li>At low frequencies, the actuator behaves approximately like a rigid-body double integrator.</li>
+<li>At higher frequencies, structural flexibility introduces resonances. These resonances vary with temperature, manufacturing differences and time.</li>
+</ul>
+<p>Even a highly accurate model learned today may become inaccurate tomorrow. <strong>Some uncertainties need to be accommodated through robust control, even when extensive training data is available.</strong></p>
+<h2 id="2-Safety-and-robustness">2. Safety and robustness</h2>
+<h3 id="Define-requirements-explicitly">Define requirements explicitly</h3>
+<p>Industrial deployment requires measurable specifications covering performance, reliability, operating conditions and failure scenarios.</p>
+<h3 id="Build-in-safety-mechanisms">Build in safety mechanisms</h3>
+<ul>
+<li>Control Barrier Functions (CBFs)</li>
+<li>Runtime monitors</li>
+<li>Fallback controllers</li>
+<li>Degraded operating modes</li>
+</ul>
+<h3 id="Establish-complementary-verification-evidence">Establish complementary verification evidence</h3>
+<p>A particularly important observation is that feedback changes the distribution of data encountered by the system. A model trained on open-loop data can encounter substantially different conditions once deployed in closed-loop control.</p>
+<h2 id="3-Where-should-learning-enter-the-feedback-system">3. Where should learning enter the feedback system?</h2>
+<table>
+<thead>
+<tr>
+<th>Function</th>
+<th>Design question</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Modeling and estimation</td>
+<td>Which unknown forces or states can data help estimate? How will the system detect unreliable estimates?</td>
+</tr>
+<tr>
+<td>Planning and guidance</td>
+<td>Can a learned planner propose a path or target that another component can check before execution?</td>
+</tr>
+<tr>
+<td>Fast feedback control</td>
+<td>Can the controller meet its deadline on the actual processor (e.g. Boeing 777) and maintain stability under uncertainty?</td>
+</tr>
+<tr>
+<td>Supervision and fallback</td>
+<td>Who can override the learned output, and what remains available after a sensor or compute failure?</td>
+</tr>
+</tbody></table>
+</div>
+</details>
 <details class="spoiler" id="mu2019">
 <summary class="spoiler-title"><b><span class="read">♥ </span>Robotic Cutting: Mechanics and Control of Knife Motion</b> [<i>Mu, et al.</i>, 2019]</summary>
 <div class="spoiler-content"><blockquote>
