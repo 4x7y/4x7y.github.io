@@ -381,15 +381,6 @@ body {
   filter: none;
   -webkit-filter: none;
 }
-article .content h2:before {
-  position: absolute;
-  top: -4px;
-  left: -1rem;
-  color: var(--color-accent);
-  content: "#";
-  font-weight: bold;
-  font-size: 1.2rem;
-}
 article .content img,
 article .content video {
   display: block;
