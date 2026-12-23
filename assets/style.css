@@ -575,7 +575,19 @@ summary:focus-visible { outline: 2px solid var(--color-accent); outline-offset: 
 .spoiler-title .star { color: inherit; }
 .spoiler, .post { min-width: 0; overflow-wrap: anywhere; }
 .spoiler-content { min-width: 0; }
-.content .katex-display { overflow-x: auto; overflow-y: hidden; padding: .25em 0; }
+.content .katex-display {
+  margin: .4em 0;
+  padding: .25em 0;
+  overflow-x: auto;
+  overflow-y: hidden;
+}
+/* Tighten the paragraphs around display math without changing inline math. */
+.content p:has(> .katex-display:only-child) { margin-block: .5em; }
+.content p:has(+ p > .katex-display:only-child) { margin-bottom: .5em; }
+.content p:has(> .katex-display:only-child) + p { margin-top: .5em; }
+/* Top-level paragraph margins stack in the article's flex column. */
+.content > p:has(> .katex-display:only-child),
+.content > p:has(> a[id^="eq-"]:only-child:empty) { margin-block: 0; }
 .content .katex { overflow-wrap: normal; }
 .content .katex img { display: inline; }
 .diagram {
