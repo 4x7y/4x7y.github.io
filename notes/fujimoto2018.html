@@ -13,11 +13,21 @@
 </head>
 
 <body class="max-width mx-auto px3">
-  <div class="content note py4">
+  <nav class="outline" aria-label="Contents">
+    <details open>
+      <summary>Contents</summary>
+      <ul><li><details open><summary><a href="#TD3-correcting-failure-modes-of-DDPG">TD3: correcting failure modes of DDPG</a></summary><ul><li><a href="#Constructing-the-target-from-the-inside-out">Constructing the target from the inside out</a></li>
+<li><details open><summary><a href="#Delayed-actor-updates">Delayed actor updates</a></summary><ul><li><a href="#One-TD3-cycle">One TD3 cycle.</a></li></ul></details></li></ul></details></li></ul>
+    </details>
+  </nav>
+  <script defer src="../assets/outline.js"></script>
+  <div class="content standalone py4">
     <article class="post">
-      <div class="content"><details open class="spoiler" id="fujimoto2018">
-<summary class="spoiler-title"><b>Addressing Function Approximation Error in Actor-Critic Methods</b> [<i>Fujimoto, van Hoof, Meger</i>, 2018]</summary>
-<div class="spoiler-content"><blockquote>
+      <div class="content"><header class="note-header" id="fujimoto2018">
+<h1 id="Addressing-Function-Approximation-Error-in-Actor-Critic-Methods">Addressing Function Approximation Error in Actor-Critic Methods</h1>
+<p><i>Fujimoto, van Hoof, Meger</i>, 2018</p>
+</header>
+<blockquote>
 <p>Scott Fujimoto, Herke van Hoof, and David Meger. &quot;<a target="_blank" rel="noopener noreferrer" href="https://proceedings.mlr.press/v80/fujimoto18a.html">Addressing Function Approximation Error in Actor-Critic Methods</a>.&quot; <em>ICML</em>, PMLR 80 (2018): 1587–1596.</p>
 </blockquote>
 <p>TD3 addresses critic errors that can destabilize <a href="../notes/lillicrap2015.html">DDPG</a>; the three changes below have separate roles.</p>
@@ -77,7 +87,6 @@ and its two kinds of noise have different roles. Conflating them produces
 a different algorithm. The version here requires continuous actions and
 uses a deterministic actor without exploration noise for evaluation.</p>
 </div>
-</details></div>
     </article>
     <footer id="footer">
       <div class="footer-right"><a href="../index.html">Notes</a></div>

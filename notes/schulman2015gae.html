@@ -13,11 +13,20 @@
 </head>
 
 <body class="max-width mx-auto px3">
-  <div class="content note py4">
+  <nav class="outline" aria-label="Contents">
+    <details open>
+      <summary>Contents</summary>
+      <ul><li><details open><summary><a href="#TD-λ-lambdaλ-methods-generalized-advantage-estimation">TD(λ) methods: generalized advantage estimation</a></summary><ul><li><a href="#Finite-rollouts-and-episode-boundaries">Finite rollouts and episode boundaries.</a></li></ul></details></li></ul>
+    </details>
+  </nav>
+  <script defer src="../assets/outline.js"></script>
+  <div class="content standalone py4">
     <article class="post">
-      <div class="content"><details open class="spoiler" id="schulman2015gae">
-<summary class="spoiler-title"><b>High-Dimensional Continuous Control Using Generalized Advantage Estimation</b> [<i>Schulman, Moritz, Levine, Jordan, Abbeel</i>, 2015]</summary>
-<div class="spoiler-content"><blockquote>
+      <div class="content"><header class="note-header" id="schulman2015gae">
+<h1 id="High-Dimensional-Continuous-Control-Using-Generalized-Advantage-Estimation">High-Dimensional Continuous Control Using Generalized Advantage Estimation</h1>
+<p><i>Schulman, Moritz, Levine, Jordan, Abbeel</i>, 2015</p>
+</header>
+<blockquote>
 <p>John Schulman, Philipp Moritz, Sergey Levine, Michael I. Jordan, and Pieter Abbeel. &quot;<a target="_blank" rel="noopener noreferrer" href="https://arxiv.org/abs/1506.02438">High-Dimensional Continuous Control Using Generalized Advantage Estimation</a>.&quot; <em>arXiv:1506.02438</em> (2015).</p>
 </blockquote>
 <p>GAE combines bootstrapped advantage estimates at several horizons. The backward recursion below handles finite rollouts and episode boundaries. See <a href="../papers/reinforcement-learning/policy-optimization/advantage-estimation/index.html">advantage estimation</a> for the role of the value baseline and discount.</p>
@@ -74,7 +83,6 @@ related to TD(<span class="katex"><span class="katex-mathml"><math xmlns="http:/
 <p><img src="../assets/figures/policy-optimization/p070-gae-results.png" alt="Dependence on the discount and GAE parameters."></p>
 <p><em>Dependence on the discount and GAE parameters.</em></p>
 </div>
-</details></div>
     </article>
     <footer id="footer">
       <div class="footer-right"><a href="../index.html">Notes</a></div>

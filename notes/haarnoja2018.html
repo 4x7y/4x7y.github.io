@@ -13,11 +13,22 @@
 </head>
 
 <body class="max-width mx-auto px3">
-  <div class="content note py4">
+  <nav class="outline" aria-label="Contents">
+    <details open>
+      <summary>Contents</summary>
+      <ul><li><details open><summary><a href="#SAC-stochastic-off-policy-learning-with-entropy">SAC: stochastic off-policy learning with entropy</a></summary><ul><li><a href="#The-objective-and-the-soft-Bellman-equations">The objective and the soft Bellman equations</a></li>
+<li><a href="#Critic-and-actor-updates">Critic and actor updates</a></li>
+<li><details open><summary><a href="#Additional-derivation-the-squashed-action-log-density">Additional derivation: the squashed-action log density</a></summary><ul><li><a href="#One-SAC-cycle">One SAC cycle.</a></li></ul></details></li></ul></details></li></ul>
+    </details>
+  </nav>
+  <script defer src="../assets/outline.js"></script>
+  <div class="content standalone py4">
     <article class="post">
-      <div class="content"><details open class="spoiler" id="haarnoja2018">
-<summary class="spoiler-title"><b>Soft Actor-Critic: Off-Policy Maximum Entropy Deep Reinforcement Learning with a Stochastic Actor</b> [<i>Haarnoja, Zhou, Abbeel, Levine</i>, 2018]</summary>
-<div class="spoiler-content"><blockquote>
+      <div class="content"><header class="note-header" id="haarnoja2018">
+<h1 id="Soft-Actor-Critic-Off-Policy-Maximum-Entropy-Deep-Reinforcement-Learning-with-a-Stochastic-Actor">Soft Actor-Critic: Off-Policy Maximum Entropy Deep Reinforcement Learning with a Stochastic Actor</h1>
+<p><i>Haarnoja, Zhou, Abbeel, Levine</i>, 2018</p>
+</header>
+<blockquote>
 <p>Tuomas Haarnoja, Aurick Zhou, Pieter Abbeel, and Sergey Levine. &quot;<a target="_blank" rel="noopener noreferrer" href="https://proceedings.mlr.press/v80/haarnoja18b.html">Soft Actor-Critic: Off-Policy Maximum Entropy Deep Reinforcement Learning with a Stochastic Actor</a>.&quot; <em>ICML</em>, PMLR 80 (2018): 1861–1870.</p>
 </blockquote>
 <p>The original 2018 SAC paper includes an explicit learned state-value network. The update equations below use the later formulation with two critics, target critics, and a fixed entropy coefficient.</p>
@@ -104,7 +115,6 @@ discrete-action SAC variants. For deterministic evaluation one commonly
 uses <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>tanh</mi><mo>⁡</mo><msub><mi>μ</mi><mi>θ</mi></msub><mo stretchy="false">(</mo><mi>s</mi><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">\tanh\mu_\theta(s)</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mop">tanh</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord"><span class="mord mathnormal">μ</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3361em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight" style="margin-right:0.0278em;">θ</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mopen">(</span><span class="mord mathnormal">s</span><span class="mclose">)</span></span></span></span>; this need not equal the mean of the squashed
 distribution.</p>
 </div>
-</details></div>
     </article>
     <footer id="footer">
       <div class="footer-right"><a href="../index.html">Notes</a></div>

@@ -13,11 +13,20 @@
 </head>
 
 <body class="max-width mx-auto px3">
-  <div class="content note py4">
+  <nav class="outline" aria-label="Contents">
+    <details open>
+      <summary>Contents</summary>
+      <ul><li><details open><summary><a href="#Practical-TRPO-algorithm">Practical TRPO algorithm</a></summary><ul><li><a href="#Additional-derivation-the-natural-gradient-direction">Additional derivation: the natural-gradient direction</a></li></ul></details></li></ul>
+    </details>
+  </nav>
+  <script defer src="../assets/outline.js"></script>
+  <div class="content standalone py4">
     <article class="post">
-      <div class="content"><details open class="spoiler" id="schulman2015trpo">
-<summary class="spoiler-title"><b>Trust Region Policy Optimization</b> [<i>Schulman, Levine, Moritz, Jordan, Abbeel</i>, 2015]</summary>
-<div class="spoiler-content"><blockquote>
+      <div class="content"><header class="note-header" id="schulman2015trpo">
+<h1 id="Trust-Region-Policy-Optimization">Trust Region Policy Optimization</h1>
+<p><i>Schulman, Levine, Moritz, Jordan, Abbeel</i>, 2015</p>
+</header>
+<blockquote>
 <p>John Schulman, Sergey Levine, Philipp Moritz, Michael I. Jordan, and Pieter Abbeel. &quot;<a target="_blank" rel="noopener noreferrer" href="https://proceedings.mlr.press/v37/schulman15.html">Trust Region Policy Optimization</a>.&quot; <em>ICML</em>, PMLR 37 (2015): 1889–1897.</p>
 </blockquote>
 <p>The <a href="../papers/reinforcement-learning/policy-optimization/trust-regions/index.html">trust-region topic notes</a> define the old-policy surrogate <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>L</mi></mrow><annotation encoding="application/x-tex">L</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord mathnormal">L</span></span></span></span> and explain the theoretical improvement bound. Here <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>h</mi><mi>a</mi><mi>t</mi><msub><mi>A</mi><mi>n</mi></msub></mrow><annotation encoding="application/x-tex">hat A_n</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8444em;vertical-align:-0.15em;"></span><span class="mord mathnormal">ha</span><span class="mord mathnormal">t</span><span class="mord"><span class="mord mathnormal">A</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.1514em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight">n</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span></span></span></span> is a fixed advantage estimate from the old policy’s data, and <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>d</mi><mi>e</mi><mi>l</mi><mi>t</mi><mi>a</mi></mrow><annotation encoding="application/x-tex">delta</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6944em;"></span><span class="mord mathnormal">d</span><span class="mord mathnormal">e</span><span class="mord mathnormal" style="margin-right:0.0197em;">l</span><span class="mord mathnormal">t</span><span class="mord mathnormal">a</span></span></span></span> limits the average policy KL change.</p>
@@ -78,7 +87,6 @@ approximations do not carry the exact worst-state theorem&#39;s guarantee.</p>
 <p><em>TRPO locomotion examples.</em></p>
 <p><strong>References:</strong> Schulman, Levine, Moritz, et al., “Trust Region Policy Optimization,” ICML 2015.</p>
 </div>
-</details></div>
     </article>
     <footer id="footer">
       <div class="footer-right"><a href="../index.html">Notes</a></div>

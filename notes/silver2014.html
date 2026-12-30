@@ -13,11 +13,20 @@
 </head>
 
 <body class="max-width mx-auto px3">
-  <div class="content note py4">
+  <nav class="outline" aria-label="Contents">
+    <details open>
+      <summary>Contents</summary>
+      <ul><li><a href="#Deterministic-policy-gradients">Deterministic policy gradients</a></li></ul>
+    </details>
+  </nav>
+  <script defer src="../assets/outline.js"></script>
+  <div class="content standalone py4">
     <article class="post">
-      <div class="content"><details open class="spoiler" id="silver2014">
-<summary class="spoiler-title"><b>Deterministic Policy Gradient Algorithms</b> [<i>Silver, Lever, Heess, Degris, Wierstra, Riedmiller</i>, 2014]</summary>
-<div class="spoiler-content"><blockquote>
+      <div class="content"><header class="note-header" id="silver2014">
+<h1 id="Deterministic-Policy-Gradient-Algorithms">Deterministic Policy Gradient Algorithms</h1>
+<p><i>Silver, Lever, Heess, Degris, Wierstra, Riedmiller</i>, 2014</p>
+</header>
+<blockquote>
 <p>David Silver, Guy Lever, Nicolas Heess, Thomas Degris, Daan Wierstra, and Martin Riedmiller. &quot;<a target="_blank" rel="noopener noreferrer" href="https://proceedings.mlr.press/v32/silver14.html">Deterministic Policy Gradient Algorithms</a>.&quot; <em>ICML</em>, PMLR 32(1) (2014): 387–395.</p>
 </blockquote>
 <p>DPG follows the action derivative of a critic through a deterministic actor. The <a href="../papers/reinforcement-learning/policy-optimization/actor-critic/index.html">pathwise-gradient overview</a> explains the local derivative and which quantities are held fixed; <a href="../notes/lillicrap2015.html">DDPG</a> adds replay and target networks.</p>
@@ -30,7 +39,6 @@ expression still has a deterministic limit:</p>
 behavior policy. Learn <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>Q</mi></mrow><annotation encoding="application/x-tex">Q</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8778em;vertical-align:-0.1944em;"></span><span class="mord mathnormal">Q</span></span></span></span> off-policy with TD(0). Using the behavior policy&#39;s state distribution introduces bias, even with an exact critic.</p>
 <p><strong>References:</strong> D. Silver, G. Lever, N. Heess, et al., “Deterministic Policy Gradient Algorithms,” ICML 2014.</p>
 </div>
-</details></div>
     </article>
     <footer id="footer">
       <div class="footer-right"><a href="../index.html">Notes</a></div>

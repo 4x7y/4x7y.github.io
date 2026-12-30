@@ -13,11 +13,24 @@
 </head>
 
 <body class="max-width mx-auto px3">
-  <div class="content note py4">
+  <nav class="outline" aria-label="Contents">
+    <details open>
+      <summary>Contents</summary>
+      <ul><li><a href="#Proximal-policy-optimization-with-a-KL-penalty">Proximal policy optimization with a KL penalty</a></li>
+<li><details open><summary><a href="#PPO-Clip">PPO-Clip</a></summary><ul><li><a href="#Work-out-the-two-signs-of-advantage">Work out the two signs of advantage.</a></li>
+<li><a href="#Clipping-is-not-a-hard-trust-region">Clipping is not a hard trust region.</a></li>
+<li><a href="#One-PPO-iteration">One PPO iteration.</a></li>
+<li><a href="#Minimal-loss-calculation">Minimal loss calculation.</a></li></ul></details></li></ul>
+    </details>
+  </nav>
+  <script defer src="../assets/outline.js"></script>
+  <div class="content standalone py4">
     <article class="post">
-      <div class="content"><details open class="spoiler" id="schulman2017ppo">
-<summary class="spoiler-title"><b>Proximal Policy Optimization Algorithms</b> [<i>Schulman, Wolski, Dhariwal, Radford, Klimov</i>, 2017]</summary>
-<div class="spoiler-content"><blockquote>
+      <div class="content"><header class="note-header" id="schulman2017ppo">
+<h1 id="Proximal-Policy-Optimization-Algorithms">Proximal Policy Optimization Algorithms</h1>
+<p><i>Schulman, Wolski, Dhariwal, Radford, Klimov</i>, 2017</p>
+</header>
+<blockquote>
 <p>John Schulman, Filip Wolski, Prafulla Dhariwal, Alec Radford, and Oleg Klimov. &quot;<a target="_blank" rel="noopener noreferrer" href="https://arxiv.org/abs/1707.06347">Proximal Policy Optimization Algorithms</a>.&quot; <em>arXiv:1707.06347</em> (2017).</p>
 </blockquote>
 <p>PPO has adaptive KL-penalty and clipped-objective variants. Both use a local action-ratio surrogate. See <a href="../papers/reinforcement-learning/policy-optimization/trust-regions/index.html">trust-region theory</a> for the surrogate’s assumptions.</p>
@@ -154,7 +167,6 @@ Track episode returns, estimated KL, policy entropy, and the fraction of
 ratios outside the clipping interval. A smaller actor loss alone does not
 demonstrate an improved policy.</p>
 </div>
-</details></div>
     </article>
     <footer id="footer">
       <div class="footer-right"><a href="../index.html">Notes</a></div>

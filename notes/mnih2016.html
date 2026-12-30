@@ -13,11 +13,20 @@
 </head>
 
 <body class="max-width mx-auto px3">
-  <div class="content note py4">
+  <nav class="outline" aria-label="Contents">
+    <details open>
+      <summary>Contents</summary>
+      <ul><li><a href="#Finite-horizon-methods-advantage-actor-critic">Finite-horizon methods: advantage actor–critic</a></li></ul>
+    </details>
+  </nav>
+  <script defer src="../assets/outline.js"></script>
+  <div class="content standalone py4">
     <article class="post">
-      <div class="content"><details open class="spoiler" id="mnih2016">
-<summary class="spoiler-title"><b>Asynchronous Methods for Deep Reinforcement Learning</b> [<i>Mnih, et al.</i>, 2016]</summary>
-<div class="spoiler-content"><blockquote>
+      <div class="content"><header class="note-header" id="mnih2016">
+<h1 id="Asynchronous-Methods-for-Deep-Reinforcement-Learning">Asynchronous Methods for Deep Reinforcement Learning</h1>
+<p><i>Mnih, et al.</i>, 2016</p>
+</header>
+<blockquote>
 <p>Volodymyr Mnih, Adrià Puigdomènech Badia, Mehdi Mirza, Alex Graves, Timothy P. Lillicrap, Tim Harley, David Silver, and Koray Kavukcuoglu. &quot;<a target="_blank" rel="noopener noreferrer" href="https://proceedings.mlr.press/v48/mniha16.html">Asynchronous Methods for Deep Reinforcement Learning</a>.&quot; <em>ICML</em>, PMLR 48 (2016): 1928–1937.</p>
 </blockquote>
 <p>A3C trains multiple actor–learners asynchronously, using their experience to update shared parameters. The equations below describe the advantage actor–critic loss also used in A2C. The <a href="../papers/reinforcement-learning/policy-optimization/advantage-estimation/index.html">topic overview</a> explains the bias–variance role of the bootstrapped targets.</p>
@@ -50,7 +59,6 @@ is the estimated advantage.</p>
 <p><em>A3C learning curves.</em></p>
 <p><strong>References:</strong> V. Mnih, A. P. Badia, M. Mirza, et al., “Asynchronous Methods for Deep Reinforcement Learning,” ICML 2016.</p>
 </div>
-</details></div>
     </article>
     <footer id="footer">
       <div class="footer-right"><a href="../index.html">Notes</a></div>

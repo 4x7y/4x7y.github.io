@@ -13,17 +13,19 @@
 </head>
 
 <body class="max-width mx-auto px3">
-  <div class="content note py4">
+  
+  <div class="content standalone py4">
     <article class="post">
-      <div class="content"><details open class="spoiler" id="levine2014">
-<summary class="spoiler-title"><b>Learning Neural Network Policies with Guided Policy Search under Unknown Dynamics</b> [<i>Levine, Abbeel</i>, 2014]</summary>
-<div class="spoiler-content"><blockquote>
+      <div class="content"><header class="note-header" id="levine2014">
+<h1 id="Learning-Neural-Network-Policies-with-Guided-Policy-Search-under-Unknown-Dynamics">Learning Neural Network Policies with Guided Policy Search under Unknown Dynamics</h1>
+<p><i>Levine, Abbeel</i>, 2014</p>
+</header>
+<blockquote>
 <p>Sergey Levine and Pieter Abbeel. &quot;<a target="_blank" rel="noopener noreferrer" href="https://proceedings.neurips.cc/paper_files/paper/2014/hash/c7c9344b5a3c0533e29fa69ce807cf08-Abstract.html">Learning Neural Network Policies with Guided Policy Search under Unknown Dynamics</a>.&quot; <em>NIPS</em> 27 (2014).</p>
 </blockquote>
 <p>This guided-policy-search method repeatedly fits local, time-varying dynamics models around collected trajectories. Local trajectory optimization supplies supervision for a shared neural policy, while coupling the local controllers to that policy reduces the mismatch between training trajectories and the policy’s own behavior.</p>
 <p>The <a href="../papers/reinforcement-learning/guided-policy-search/index.html">guided-policy-search notes</a> contain the constrained formulation, Gaussian-mixture prior and local-model loop, controller-comparison figures, and links to alternative coupling methods. The later <a href="../notes/levine2016.html">visuomotor-policy paper</a> develops the image-to-torque application.</p>
 </div>
-</details></div>
     </article>
     <footer id="footer">
       <div class="footer-right"><a href="../index.html">Notes</a></div>

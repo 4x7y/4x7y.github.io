@@ -13,11 +13,25 @@
 </head>
 
 <body class="max-width mx-auto px3">
-  <div class="content note py4">
+  <nav class="outline" aria-label="Contents">
+    <details open>
+      <summary>Contents</summary>
+      <ul><li><a href="#REINFORCE-vanilla-policy-gradient-pseudocode">REINFORCE / vanilla policy gradient pseudocode</a></li>
+<li><details open><summary><a href="#Connecting-the-derivation-to-a-VPG-implementation">Connecting the derivation to a VPG implementation</a></summary><ul><li><a href="#A-backward-pass-through-rewards">A backward pass through rewards.</a></li>
+<li><a href="#The-actor-loss-is-a-gradient-device">The actor loss is a gradient device.</a></li>
+<li><a href="#A-compact-actor-update-pattern">A compact actor-update pattern.</a></li>
+<li><a href="#Two-normalization-conventions">Two normalization conventions.</a></li>
+<li><a href="#Discounted-objectives-require-explicit-time-weighting">Discounted objectives require explicit time weighting.</a></li></ul></details></li></ul>
+    </details>
+  </nav>
+  <script defer src="../assets/outline.js"></script>
+  <div class="content standalone py4">
     <article class="post">
-      <div class="content"><details open class="spoiler" id="williams1992">
-<summary class="spoiler-title"><b>Simple Statistical Gradient-Following Algorithms for Connectionist Reinforcement Learning</b> [<i>Williams</i>, 1992]</summary>
-<div class="spoiler-content"><blockquote>
+      <div class="content"><header class="note-header" id="williams1992">
+<h1 id="Simple-Statistical-Gradient-Following-Algorithms-for-Connectionist-Reinforcement-Learning">Simple Statistical Gradient-Following Algorithms for Connectionist Reinforcement Learning</h1>
+<p><i>Williams</i>, 1992</p>
+</header>
+<blockquote>
 <p>Ronald J. Williams. &quot;<a target="_blank" rel="noopener noreferrer" href="https://people.cs.umass.edu/~barto/courses/cs687/williams92simple.pdf">Simple Statistical Gradient-Following Algorithms for Connectionist Reinforcement Learning</a>.&quot; <em>Machine Learning</em> 8 (1992): 229–256.</p>
 </blockquote>
 <p>REINFORCE estimates policy gradients using sampled returns and log-action probabilities. See the <a href="../papers/reinforcement-learning/policy-optimization/policy-gradients/index.html">policy-gradient topic notes</a> for the derivation. The update loop below includes learned baselines and practical VPG implementation details.</p>
@@ -128,7 +142,6 @@ state-visitation measure. Using discounted advantages while uniformly
 averaging timesteps is a common practical convention, but it should not be
 silently identified with this exact initial-state discounted objective.</p>
 </div>
-</details></div>
     </article>
     <footer id="footer">
       <div class="footer-right"><a href="../index.html">Notes</a></div>

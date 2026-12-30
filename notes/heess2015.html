@@ -13,11 +13,21 @@
 </head>
 
 <body class="max-width mx-auto px3">
-  <div class="content note py4">
+  <nav class="outline" aria-label="Contents">
+    <details open>
+      <summary>Contents</summary>
+      <ul><li><a href="#Stochastic-value-gradients-SVG-0">Stochastic value gradients: SVG(0)</a></li>
+<li><a href="#SVG-1-and-SVG-infty">SVG(1) and SVG(∞)</a></li></ul>
+    </details>
+  </nav>
+  <script defer src="../assets/outline.js"></script>
+  <div class="content standalone py4">
     <article class="post">
-      <div class="content"><details open class="spoiler" id="heess2015">
-<summary class="spoiler-title"><b>Learning Continuous Control Policies by Stochastic Value Gradients</b> [<i>Heess, Wayne, Silver, Lillicrap, Tassa, Erez</i>, 2015]</summary>
-<div class="spoiler-content"><blockquote>
+      <div class="content"><header class="note-header" id="heess2015">
+<h1 id="Learning-Continuous-Control-Policies-by-Stochastic-Value-Gradients">Learning Continuous Control Policies by Stochastic Value Gradients</h1>
+<p><i>Heess, Wayne, Silver, Lillicrap, Tassa, Erez</i>, 2015</p>
+</header>
+<blockquote>
 <p>Nicolas Heess, Greg Wayne, David Silver, Timothy Lillicrap, Yuval Tassa, and Tom Erez. &quot;<a target="_blank" rel="noopener noreferrer" href="https://arxiv.org/abs/1510.09142">Learning Continuous Control Policies by Stochastic Value Gradients</a>.&quot; <em>NIPS</em> 28 (2015).</p>
 </blockquote>
 <p>The <a href="../papers/reinforcement-learning/policy-optimization/actor-critic/index.html">pathwise-gradient overview</a> introduces the reparameterized policy and the critic’s action derivative. SVG varies how much of the future is differentiated through a model.</p>
@@ -58,7 +68,6 @@ computation graph.</p>
 <p><img src="../assets/figures/policy-optimization/p081-svg-results.png" alt="SVG learning curves."></p>
 <p><em>SVG learning curves.</em></p>
 </div>
-</details></div>
     </article>
     <footer id="footer">
       <div class="footer-right"><a href="../index.html">Notes</a></div>

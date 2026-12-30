@@ -13,11 +13,22 @@
 </head>
 
 <body class="max-width mx-auto px3">
-  <div class="content note py4">
+  <nav class="outline" aria-label="Contents">
+    <details open>
+      <summary>Contents</summary>
+      <ul><li><a href="#Trajectory-Planner">Trajectory Planner</a></li>
+<li><a href="#Jumping-Controller">Jumping Controller</a></li>
+<li><a href="#Landing-Controller">Landing Controller</a></li></ul>
+    </details>
+  </nav>
+  <script defer src="../assets/outline.js"></script>
+  <div class="content standalone py4">
     <article class="post">
-      <div class="content"><details open class="spoiler" id="nguyen2019">
-<summary class="spoiler-title"><b><span class="read">♥ </span>Optimized Jumping on the MIT Cheetah 3 Robot</b> [<i>Nguyen, et al.</i>, 2019]</summary>
-<div class="spoiler-content"><blockquote>
+      <div class="content"><header class="note-header" id="nguyen2019">
+<h1 id="Optimized-Jumping-on-the-MIT-Cheetah-3-Robot">Optimized Jumping on the MIT Cheetah 3 Robot</h1>
+<p><span class="read">♥ </span><i>Nguyen, et al.</i>, 2019</p>
+</header>
+<blockquote>
 <p>Quan Nguyen, Matthew. J. Powell, Benjamin Katz, Jaed Di Carlo, and Sangbae Kim. &quot;Optimized Jumping on the MIT Cheetah 3 Robot.&quot; <em>IEEE International Conference on Robotics and Automation (ICRA)</em>, submitted, 2019.</p>
 </blockquote>
 <img src="../assets/figures/cheetah3/config.png" alt="config" width="500" loading="lazy">
@@ -83,7 +94,6 @@
 <p>Note that the QP can be solved in real-time 1kHz and subjects to friction cone constraints.  Swing legs have <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>F</mi><mrow><mi mathvariant="normal">s</mi><mi mathvariant="normal">w</mi><mi mathvariant="normal">i</mi><mi mathvariant="normal">n</mi><mi mathvariant="normal">g</mi></mrow></msub><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">F_{\rm swing} = 0</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.9694em;vertical-align:-0.2861em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.1389em;">F</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3175em;"><span style="top:-2.55em;margin-left:-0.1389em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight"><span class="mord mathrm mtight" style="margin-right:0.0139em;">swing</span></span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.2861em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">0</span></span></span></span>. </p>
 <p>Substitute <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>F</mi><mo>∗</mo></msup></mrow><annotation encoding="application/x-tex">F^*</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6887em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.1389em;">F</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.6887em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mbin mtight">∗</span></span></span></span></span></span></span></span></span></span></span> back to the system dynamics equation to get joint torque <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="bold-italic">τ</mi></mrow><annotation encoding="application/x-tex">\boldsymbol{\tau}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.4444em;"></span><span class="mord"><span class="mord"><span class="mord boldsymbol" style="margin-right:0.1347em;">τ</span></span></span></span></span></span>.</p>
 </div>
-</details></div>
     </article>
     <footer id="footer">
       <div class="footer-right"><a href="../index.html">Notes</a></div>

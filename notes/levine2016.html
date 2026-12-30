@@ -13,11 +13,20 @@
 </head>
 
 <body class="max-width mx-auto px3">
-  <div class="content note py4">
+  <nav class="outline" aria-label="Contents">
+    <details open>
+      <summary>Contents</summary>
+      <ul><li><a href="#Instrumented-training-and-visuomotor-policies">Instrumented training and visuomotor policies</a></li></ul>
+    </details>
+  </nav>
+  <script defer src="../assets/outline.js"></script>
+  <div class="content standalone py4">
     <article class="post">
-      <div class="content"><details open class="spoiler" id="levine2016">
-<summary class="spoiler-title"><b>End-to-End Training of Deep Visuomotor Policies</b> [<i>Levine, Finn, Darrell, Abbeel</i>, 2016]</summary>
-<div class="spoiler-content"><blockquote>
+      <div class="content"><header class="note-header" id="levine2016">
+<h1 id="End-to-End-Training-of-Deep-Visuomotor-Policies">End-to-End Training of Deep Visuomotor Policies</h1>
+<p><i>Levine, Finn, Darrell, Abbeel</i>, 2016</p>
+</header>
+<blockquote>
 <p>Sergey Levine, Chelsea Finn, Trevor Darrell, and Pieter Abbeel. &quot;<a target="_blank" rel="noopener noreferrer" href="https://jmlr.org/papers/v17/15-522.html">End-to-End Training of Deep Visuomotor Policies</a>.&quot; <em>Journal of Machine Learning Research</em> 17(39) (2016): 1–40.</p>
 </blockquote>
 <p>The policy maps visual observations to motor torques, using instrumented training to provide state information to local controllers. See <a href="../papers/reinforcement-learning/guided-policy-search/index.html">guided policy search</a> for the local-controller training loop and distribution-matching problem.</p>
@@ -74,7 +83,6 @@ time the learned policy receives observations <span class="katex"><span class="k
 <p><strong>References:</strong> Levine*, Finn*, Darrell, and Abbeel, JMLR 2016.</p>
 <p>Training can use motion capture or the known geometry of a second robot arm holding the target. At test time, the policy uses visual observations. In the hammer example, successful control depends on both the nail&#39;s location and how the hammer is held; looking only for the target is insufficient.</p>
 </div>
-</details></div>
     </article>
     <footer id="footer">
       <div class="footer-right"><a href="../index.html">Notes</a></div>

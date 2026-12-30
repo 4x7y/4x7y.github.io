@@ -13,11 +13,20 @@
 </head>
 
 <body class="max-width mx-auto px3">
-  <div class="content note py4">
+  <nav class="outline" aria-label="Contents">
+    <details open>
+      <summary>Contents</summary>
+      <ul><li><details open><summary><a href="#Deep-deterministic-policy-gradients">Deep deterministic policy gradients</a></summary><ul><li><details open><summary><a href="#DDPG-in-implementation-replay-targets-and-actor-gradients">DDPG in implementation: replay, targets, and actor gradients</a></summary><ul><li><a href="#A-DDPG-update-cycle">A DDPG update cycle.</a></li></ul></details></li></ul></details></li></ul>
+    </details>
+  </nav>
+  <script defer src="../assets/outline.js"></script>
+  <div class="content standalone py4">
     <article class="post">
-      <div class="content"><details open class="spoiler" id="lillicrap2015">
-<summary class="spoiler-title"><b>Continuous Control with Deep Reinforcement Learning</b> [<i>Lillicrap, et al.</i>, 2015]</summary>
-<div class="spoiler-content"><blockquote>
+      <div class="content"><header class="note-header" id="lillicrap2015">
+<h1 id="Continuous-Control-with-Deep-Reinforcement-Learning">Continuous Control with Deep Reinforcement Learning</h1>
+<p><i>Lillicrap, et al.</i>, 2015</p>
+</header>
+<blockquote>
 <p>Timothy P. Lillicrap, Jonathan J. Hunt, Alexander Pritzel, Nicolas Heess, Tom Erez, Yuval Tassa, David Silver, and Daan Wierstra. &quot;<a target="_blank" rel="noopener noreferrer" href="https://arxiv.org/abs/1509.02971">Continuous Control with Deep Reinforcement Learning</a>.&quot; <em>arXiv:1509.02971</em> (2015); presented at ICLR 2016.</p>
 </blockquote>
 <p>DDPG builds on <a href="../notes/silver2014.html">deterministic policy gradients</a>, using replay and target networks to stabilize learning. Exploration noise is used during data collection; the actor update evaluates the deterministic policy.</p>
@@ -99,7 +108,6 @@ optimized. Evaluation ordinarily omits that noise. Random actions can also
 initialize the replay buffer. Replay improves data reuse but does not
 guarantee accurate values for actions outside the available experience.</p>
 </div>
-</details></div>
     </article>
     <footer id="footer">
       <div class="footer-right"><a href="../index.html">Notes</a></div>
